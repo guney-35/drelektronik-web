@@ -9,3 +9,65 @@
   for = "/admin/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+# Ek alan adları ve Netlify adresi → ana adrese kalıcı (301) yönlendirme
+
+[[redirects]]
+  from = "https://izmirrobotsupurgetamircisi.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://izmirrobotsupurgetamircisi.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.izmirrobotsupurgetamircisi.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.izmirrobotsupurgetamircisi.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://dysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://dysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.dysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.dysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://drelektronik-web.netlify.app/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://drelektronik-web.netlify.app/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
