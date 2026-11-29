@@ -37,6 +37,23 @@ for (const f of ["favicon.svg", "apple-touch-icon.png"]) {
 }
 fs.writeFileSync(path.join(OUT, "404.html"), render.notFound(content));
 
+/* GitHub Pages ayarları: alan adı ve Jekyll'in kapatılması */
+const siteHost = String(content.seo.siteUrl || "").replace(/^https?:\/\//, "").replace(/\/+$/, "");
+if (siteHost) fs.writeFileSync(path.join(OUT, "CNAME"), siteHost + "\n");
+fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
+
+/* Adı değişen sayfalar: eski adresten yenisine yönlendiren küçük sayfalar */
+const moved = { "philips-kahve-makinesi-tamiri": "kahve-makinesi-tamiri" };
+for (const [from, to] of Object.entries(moved)) {
+  const url = "/" + to + "/";
+  const html = '<!doctype html><html lang="tr"><head><meta charset="utf-8">' +
+    '<title>Sayfa taşındı</title><link rel="canonical" href="https://' + siteHost + url + '">' +
+    '<meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=' + url + '">' +
+    '<script>location.replace("' + url + '")</script></head><body><a href="' + url + '">Yeni sayfaya git</a></body></html>';
+  fs.mkdirSync(path.join(OUT, from), { recursive: true });
+  fs.writeFileSync(path.join(OUT, from, "index.html"), html);
+}
+
 fs.writeFileSync(path.join(OUT, "index.html"), render(content));
 for (const { slug, page } of render.pages(content)) {
   const dir = path.join(OUT, slug);

@@ -4,6 +4,9 @@ backend:
   name: github
   repo: guney-35/drelektronik-web
   branch: main
+  # Site GitHub Pages'te; panel girişi Netlify'ın giriş servisi üzerinden yapılır
+  base_url: https://api.netlify.com
+  site_domain: drelektronik-web.netlify.app
   commit_messages:
     update: "Panelden güncellendi: {{slug}}"
     uploadMedia: "Görsel yüklendi: {{path}}"
