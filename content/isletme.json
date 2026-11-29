@@ -11,15 +11,11 @@
   "hours": [
     {
       "closed": false,
-      "label": "Pazartesi-Cuma",
+      "label": "Cumartesi",
       "opens": "08:00",
-      "closes": "18:00",
+      "closes": "15:00",
       "days": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
+        "Saturday"
       ]
     }
   ],
