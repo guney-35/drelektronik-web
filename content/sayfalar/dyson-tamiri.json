@@ -1,16 +1,12 @@
 {
-  "url": "dyson-tamiri",
-  "order": 2,
-  "published": true,
+  "faultsTitle": "Dyson'da onardığımız arızalar",
   "brand": "Dyson",
-  "menuTitle": "Dyson Tamiri",
-  "seoTitle": "Dyson Tamiri İzmir | Süpürge, Airwrap, Supersonic | Dr. Elektronik",
-  "seoDescription": "İzmir'de Dyson tamiri: V8, V10, V11, V12, V15 şarjlı süpürge, Airwrap, Supersonic, Corrale ve Airstrait. Batarya yenileme, motor ve kart onarımı. Türkiye geneli ücretsiz kargo.",
-  "keywords": "Dyson tamiri, Dyson tamiri İzmir, Dyson servisi, Dyson süpürge tamiri, Dyson V11 tamiri, Dyson V15 tamiri, Dyson batarya değişimi, Dyson Airwrap tamiri, Dyson Supersonic tamiri",
-  "eyebrow": "Dyson onarım uzmanı",
   "h1": "İzmir'de *Dyson Tamiri*",
+  "eyebrow": "Dyson onarım uzmanı",
+  "models": "Dyson V6, V7, V8, V10, V11, V12 Detect Slim, V15 Detect, Gen5 · Airwrap · Supersonic · Corrale · Airstrait · Dyson hava temizleyici ve fanlar.",
+  "keywords": "Dyson tamiri, Dyson tamiri İzmir, Dyson servisi, Dyson süpürge tamiri, Dyson V11 tamiri, Dyson V15 tamiri, Dyson batarya değişimi, Dyson Airwrap tamiri, Dyson Supersonic tamiri",
   "intro": "Dyson şarjlı dikey süpürgeler, Airwrap, Supersonic saç kurutma makinesi, Corrale ve Airstrait düzleştiricilerde kart seviyesinde arıza tespiti ve onarım. Garantisi bitmiş ya da tamiri pahalı bulunan Dyson cihazlarınızı yeniden çalıştırıyoruz.",
-  "ctaText": "Dyson'ım için bilgi al",
+  "published": true,
   "sections": [
     {
       "title": "Dyson şarjlı süpürge tamiri",
@@ -25,7 +21,8 @@
       "text": "Şarj süresi kısalmış ya da tam şarjda bile hemen kapanan Dyson süpürgelerde batarya paketi, kaliteli lityum iyon hücrelerle yenilenebilir. Hücreler punta kaynağı ile birleştirilir, koruma kartı kontrol edilir ve paket kapasite testinden geçirilir. Batarya tamiri ve üretimi sayfamızda süreci ayrıntılı anlattık."
     }
   ],
-  "faultsTitle": "Dyson'da onardığımız arızalar",
+  "order": 2,
+  "url": "dyson-tamiri",
   "faults": [
     "Kesik kesik çalışma (pulsing), tetikte durma",
     "Hiç açılmama, şarj olmama",
@@ -36,11 +33,23 @@
     "Corrale / Airstrait açılmıyor, ısınmıyor",
     "Kablo, fiş ve şarj soketi hasarları"
   ],
-  "models": "Dyson V6, V7, V8, V10, V11, V12 Detect Slim, V15 Detect, Gen5 · Airwrap · Supersonic · Corrale · Airstrait · Dyson hava temizleyici ve fanlar.",
   "faq": [
-    { "q": "Dyson süpürgem kesik kesik çalışıyor, tamir edilebilir mi?", "a": "Evet. Bu belirti genellikle batarya, batarya koruma kartı veya bağlantı sorunundan kaynaklanır. Ölçüm yaparak nedeni buluyor ve onarıyoruz." },
-    { "q": "Dyson bataryası değiştirilebilir mi?", "a": "Evet. Batarya paketini kaliteli hücrelerle yeniliyor, koruma kartını kontrol ediyor ve kapasite testinden geçiriyoruz." },
-    { "q": "Şehir dışından Dyson gönderebilir miyim?", "a": "Evet. Türkiye'nin her ilinden anlaşmalı kargo ile ücretsiz gönderim yapabilirsiniz." }
+    {
+      "q": "Dyson süpürgem kesik kesik çalışıyor, tamir edilebilir mi?",
+      "a": "Evet. Bu belirti genellikle batarya, batarya koruma kartı veya bağlantı sorunundan kaynaklanır. Ölçüm yaparak nedeni buluyor ve onarıyoruz."
+    },
+    {
+      "q": "Dyson bataryası değiştirilebilir mi?",
+      "a": "Evet. Batarya paketini kaliteli hücrelerle yeniliyor, koruma kartını kontrol ediyor ve kapasite testinden geçiriyoruz."
+    },
+    {
+      "q": "Şehir dışından Dyson gönderebilir miyim?",
+      "a": "Evet. Türkiye'nin her ilinden anlaşmalı kargo ile ücretsiz gönderim yapabilirsiniz."
+    }
   ],
-  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dyson'ın yetkili servisi değildir. Dyson adı yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+  "menuTitle": "Dyson Tamiri",
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dyson'ın yetkili servisi değildir. Dyson adı yalnızca onardığımız cihazları belirtmek için kullanılmıştır.",
+  "seoTitle": "Dyson Tamiri İzmir | Süpürge, Airwrap, Airstraight | Dr. Elektronik",
+  "ctaText": "Dyson'ım için bilgi al",
+  "seoDescription": "İzmir'de Dyson tamiri: V8, V10, V11, V12, V15 şarjlı süpürge, Airwrap, Supersonic, Corrale ve Airstrait. Batarya yenileme, motor ve kart onarımı. Türkiye geneli ücretsiz kargo."
 }
