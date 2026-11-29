@@ -122,6 +122,7 @@ collections:
                 options:
                   - { label: "Robot süpürge", value: robot }
                   - { label: "Dyson / dikey süpürge", value: dyson }
+                  - { label: "Kahve makinesi", value: coffee }
                   - { label: "İstasyon", value: station }
                   - { label: "Anakart / çip", value: chip }
                   - { label: "Batarya", value: battery }

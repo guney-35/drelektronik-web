@@ -153,6 +153,14 @@
       ]
     },
     {
+      "icon": "coffee",
+      "featured": false,
+      "page": "philips-kahve-makinesi-tamiri",
+      "title": "Philips Kahve Makinesi Tamiri",
+      "text": "Philips ve Saeco tam otomatik espresso makinelerinde demleme ünitesi, pompa, ısıtıcı, öğütücü ve anakart arızaları. Kireç temizliği ve bakım.",
+      "items": []
+    },
+    {
       "icon": "chip",
       "featured": false,
       "title": "Elektronik Anakart Tamiri",
