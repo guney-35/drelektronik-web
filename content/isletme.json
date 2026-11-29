@@ -11,15 +11,6 @@
   "hours": [
     {
       "closed": false,
-      "label": "Cumartesi",
-      "opens": "08:00",
-      "closes": "15:00",
-      "days": [
-        "Saturday"
-      ]
-    },
-    {
-      "closed": false,
       "label": "Haftaiçi",
       "days": [
         "Monday",
@@ -30,6 +21,15 @@
       ],
       "opens": "08:00",
       "closes": "18:00"
+    },
+    {
+      "closed": false,
+      "label": "Cumartesi",
+      "opens": "08:00",
+      "closes": "15:00",
+      "days": [
+        "Saturday"
+      ]
     }
   ],
   "phoneDisplay": "0542 106 22 35",
