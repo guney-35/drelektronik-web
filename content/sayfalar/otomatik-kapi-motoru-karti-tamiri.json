@@ -1,0 +1,42 @@
+{
+  "url": "otomatik-kapi-motoru-karti-tamiri",
+  "order": 6,
+  "published": true,
+  "brand": "",
+  "menuTitle": "Otomatik Kapı Motoru Kartı Tamiri",
+  "seoTitle": "Otomatik Kapı Motoru Kartı Tamiri İzmir | Bahçe & Garaj Kapısı",
+  "seoDescription": "Bahçe, garaj, sürgülü ve kollu otomatik kapı motoru kontrol kartı tamiri. Yanmış kart, röle, kumanda alıcısı ve fotosel girişi arızaları. Yeni kart almadan onarım. İzmir Gaziemir.",
+  "keywords": "otomatik kapı motoru kartı tamiri, kapı motoru kartı tamiri İzmir, bahçe kapısı motor kartı, garaj kapısı kartı tamiri, sürgülü kapı motor kartı, kapı kumanda kartı tamiri",
+  "eyebrow": "Kapı otomasyon kartları",
+  "h1": "Otomatik *Kapı Motoru Kartı* Tamiri",
+  "intro": "Bahçe, garaj, sürgülü, kollu ve bariyer tipi otomatik kapı motorlarının kontrol kartlarını onarıyoruz. Yıldırım, aşırı gerilim ya da nem nedeniyle arızalanan kartı çoğu zaman yeni kart fiyatının çok altında tamir etmek mümkün.",
+  "ctaText": "Kapı kartım için bilgi al",
+  "sections": [
+    {
+      "title": "Kart değiştirmeden önce tamir",
+      "text": "Otomatik kapı kartı arızalandığında genellikle ilk önerilen çözüm yeni kart almaktır. Oysa arızanın büyük kısmı kartın tamamından değil; bir röleden, güç katındaki bir komponentten, yanmış bir sigorta ya da varistörden veya kumanda alıcı devresinden kaynaklanır.\n\nKartı atölyemizde ölçüm yaparak inceliyor, arızalı komponenti değiştiriyor ve kartı test ediyoruz. Böylece hem daha az ödüyor hem de kapınızın mevcut ayarlarını ve kumandalarını korumuş oluyorsunuz."
+    },
+    {
+      "title": "Nasıl gönderilir?",
+      "text": "Kapı motorunun tamamını sökmenize gerek yok; sadece kontrol kartını getirmeniz ya da kargo ile göndermeniz yeterli. Kartı sökmeden önce kabloların bağlı olduğu klemenslerin fotoğrafını çekmenizi öneriyoruz. Göndermeden önce WhatsApp'tan kartın fotoğrafını ve arızayı yazarsanız ön bilgi verebiliriz."
+    }
+  ],
+  "faultsTitle": "Onardığımız kapı kartı arızaları",
+  "faults": [
+    "Kart hiç çalışmıyor, enerji gelmiyor",
+    "Yıldırım veya aşırı gerilim sonrası yanan kartlar",
+    "Kapı açılıyor ama kapanmıyor (ya da tersi)",
+    "Kumanda algılanmıyor, alıcı devresi arızası",
+    "Fotosel ve güvenlik girişleri çalışmıyor",
+    "Limit (sınır) anahtarı ve enkoder girişi arızaları",
+    "Röle, triyak ve motor sürücü arızaları",
+    "Nem ve oksitlenme kaynaklı arızalar"
+  ],
+  "models": "Bahçe kapısı (sürgülü ve kanatlı), garaj kapısı (seksiyonel ve kepenk), kollu kapı ve otopark bariyeri motor kartları. Yaygın kullanılan yerli ve yabancı markaların kontrol kartları.",
+  "faq": [
+    { "q": "Kapı motorunun tamamını getirmem gerekir mi?", "a": "Hayır. Çoğu durumda sadece kontrol kartını getirmeniz ya da göndermeniz yeterlidir." },
+    { "q": "Yıldırım düşen kartlar tamir edilebilir mi?", "a": "Çoğu zaman evet. Aşırı gerilim genellikle koruma elemanlarına ve güç katına zarar verir; bu komponentler değiştirilerek kart yeniden çalışır hale getirilebilir." },
+    { "q": "Tamir sonrası kumandalarımı yeniden tanıtmam gerekir mi?", "a": "Kartın hafızası korunduysa gerekmez. Gerekirse kumanda tanıtma işlemini nasıl yapacağınızı anlatırız." }
+  ],
+  "disclaimer": ""
+}

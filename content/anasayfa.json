@@ -12,6 +12,7 @@
   "brands": ["Roborock", "Dreame", "Xiaomi", "Ecovacs", "iRobot Roomba", "Dyson", "Philips", "Samsung", "Tefal", "Eureka", "Narwal"],
   "station": {
     "eyebrow": "İstasyonlu Robot Süpürge Uzmanı",
+    "page": "istasyonlu-robot-supurge-servisi",
     "title": "Türkiye'nin en iyi istasyonlu robot süpürge servisi",
     "text": "Kendini boşaltan, mopunu yıkayan, kurutan ve suyunu kendisi dolduran istasyonlu robot süpürgeler, sıradan bir süpürgeden çok daha karmaşık cihazlardır. Pek çok servisin geri çevirdiği bu modellerde uzmanız. Robotun anakartından istasyonun pompa, vana ve sensörlerine kadar tüm sistemi elektronik mühendisliği bilgisiyle onarıyoruz. Türkiye'nin her ilinden ücretsiz kargo ile gönderilen istasyonlu robot süpürgeleri İzmir'deki atölyemizde tamir ediyoruz.",
     "faults": [
@@ -30,6 +31,7 @@
     {
       "icon": "robot",
       "featured": true,
+      "page": "istasyonlu-robot-supurge-servisi",
       "title": "Robot Süpürge Tamiri",
       "text": "Roborock, Dreame, Xiaomi, Roomba, Ecovacs ve tüm markalarda anakart, motor, sensör, lidar, şarj ve istasyon arızaları. Karmaşık istasyonlu modellerde Türkiye'nin en iyi servisiyiz.",
       "items": ["Lidar / lazer sensör arızası", "Şarj olmama, istasyonu bulamama", "Fırça, fan ve tekerlek motoru", "İstasyon pompa ve su sistemi"]
@@ -37,6 +39,7 @@
     {
       "icon": "dyson",
       "featured": true,
+      "page": "dyson-tamiri",
       "title": "Dyson Tamiri",
       "text": "Dyson V8, V10, V11, V12, V15 şarjlı dikey süpürgeler, Airwrap, Supersonic, Corrale, Airstrait ve hava temizleyicilerde profesyonel onarım.",
       "items": ["Kesik kesik çalışma, açılmama", "Batarya yenileme", "Motor ve kart onarımı", "Tamir edilen dikey süpürgelere ücretsiz temizlik"]
@@ -51,6 +54,7 @@
     {
       "icon": "battery",
       "featured": false,
+      "page": "batarya-tamiri-ve-uretimi",
       "title": "Batarya Tamiri ve Üretimi",
       "text": "Robot süpürge, Dyson, scooter, e-bisiklet ve özel cihazlar için batarya yenileme; ihtiyaca özel lityum batarya paketi üretimi.",
       "items": []
@@ -58,6 +62,7 @@
     {
       "icon": "gate",
       "featured": false,
+      "page": "otomatik-kapi-motoru-karti-tamiri",
       "title": "Otomatik Kapı Motoru Kartı",
       "text": "Bahçe, garaj, sürgülü ve fotoselli kapı motorlarının kontrol kartlarında arıza tespiti ve tamiri. Yeni kart parası ödemeden çözüm.",
       "items": []

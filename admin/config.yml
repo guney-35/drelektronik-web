@@ -105,6 +105,7 @@ collections:
             widget: object
             fields:
               - { name: eyebrow, label: "Küçük başlık", widget: string }
+              - { name: page, label: "Detay sayfası adresi (Hizmet Sayfaları'ndaki URL)", widget: string, required: false }
               - { name: title, label: "Başlık", widget: string }
               - { name: text, label: "Metin", widget: text }
               - { name: faults, label: "Onarılan arızalar", widget: list, field: { name: fault, label: Arıza, widget: string } }
@@ -127,6 +128,7 @@ collections:
                   - { label: "Kapı", value: gate }
                   - { label: "Scooter", value: scooter }
               - { name: featured, label: "Büyük kart olarak göster", widget: boolean, default: false, required: false }
+              - { name: page, label: "Detay sayfası adresi (isteğe bağlı)", widget: string, required: false, hint: "Hizmet Sayfaları'ndaki URL, örn: dyson-tamiri" }
               - { name: title, label: "Başlık", widget: string }
               - { name: text, label: "Açıklama", widget: text }
               - { name: items, label: "Madde listesi (isteğe bağlı)", widget: list, required: false, field: { name: item, label: Madde, widget: string } }
@@ -189,3 +191,54 @@ collections:
           - { name: instagramPostCount, label: "Gösterilecek Instagram post sayısı", widget: number, value_type: int, min: 3, max: 30, default: 9 }
           - { name: trustindexScriptUrl, label: "Google yorum widget'ı (Trustindex loader adresi)", widget: string, required: false, hint: "Örn: https://cdn.trustindex.io/loader.js?a1b2c3" }
           - { name: googleSearchConsoleCode, label: "Google Search Console doğrulama kodu", widget: string, required: false, hint: "Sadece content=\"...\" içindeki kod" }
+
+  # ====================================================================
+  - name: sayfalar
+    label: Hizmet Sayfaları
+    label_singular: hizmet sayfası
+    description: "Her hizmet için Google'da ayrı bulunan sayfalar. Yeni sayfa ekleyebilir, sırasını değiştirebilir veya yayından kaldırabilirsiniz."
+    folder: content/sayfalar
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{fields.url}}"
+    identifier_field: menuTitle
+    summary: "{{fields.menuTitle}}  —  /{{fields.url}}/"
+    sortable_fields: [order, menuTitle]
+    editor:
+      preview: false
+    fields:
+      - { name: menuTitle, label: "Sayfa adı (menüde görünen)", widget: string }
+      - { name: url, label: "Sayfa adresi (URL)", widget: string, pattern: ["^[a-z0-9-]+$", "Sadece küçük harf, rakam ve tire (-) kullanın. Türkçe karakter kullanmayın."], hint: "Örn: dyson-tamiri → robotsupurgetamiri.com/dyson-tamiri/ — Yayınlandıktan sonra değiştirmemeniz önerilir." }
+      - { name: published, label: "Yayında", widget: boolean, default: true }
+      - { name: order, label: "Menüdeki sırası", widget: number, value_type: int, default: 10 }
+      - { name: brand, label: "Marka (varsa)", widget: string, required: false, hint: "Ana sayfadaki marka şeridinde bu markanın adı bu sayfaya link olur. Örn: Dyson" }
+      - { name: seoTitle, label: "Google başlığı", widget: string, hint: "En fazla ~65 karakter" }
+      - { name: seoDescription, label: "Google açıklaması", widget: text, hint: "En fazla ~160 karakter" }
+      - { name: keywords, label: "Anahtar kelimeler (virgülle)", widget: text, required: false }
+      - { name: eyebrow, label: "Küçük üst başlık", widget: string, required: false }
+      - { name: h1, label: "Sayfa başlığı", widget: string, hint: "Renkli görünmesini istediğiniz kelimeleri *yıldız* içine alın" }
+      - { name: intro, label: "Giriş paragrafı", widget: text }
+      - { name: ctaText, label: "WhatsApp buton yazısı", widget: string, required: false }
+      - name: sections
+        label: "Metin bölümleri"
+        label_singular: "bölüm"
+        widget: list
+        summary: "{{fields.title}}"
+        fields:
+          - { name: title, label: "Bölüm başlığı", widget: string }
+          - { name: text, label: "Metin", widget: text, hint: "Yeni paragraf için bir satır boşluk bırakın" }
+      - { name: faultsTitle, label: "Liste başlığı", widget: string, required: false }
+      - { name: faults, label: "Liste maddeleri (arızalar / hizmetler)", widget: list, required: false, field: { name: item, label: Madde, widget: string } }
+      - { name: models, label: "Modeller", widget: text, required: false }
+      - name: faq
+        label: "Sıkça sorulan sorular"
+        label_singular: "soru"
+        widget: list
+        required: false
+        summary: "{{fields.q}}"
+        fields:
+          - { name: q, label: "Soru", widget: string }
+          - { name: a, label: "Cevap", widget: text }
+      - { name: disclaimer, label: "Alt not (örn. yetkili servis değiliz)", widget: text, required: false }

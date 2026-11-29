@@ -1,0 +1,41 @@
+{
+  "url": "roborock-servisi",
+  "order": 3,
+  "published": true,
+  "brand": "Roborock",
+  "menuTitle": "Roborock Servisi",
+  "seoTitle": "Roborock Servisi ve Tamiri | S8, Qrevo, İstasyonlu Modeller | Dr. Elektronik",
+  "seoDescription": "Roborock robot süpürge tamiri: S7, S8, Q serisi, Qrevo ve Ultra istasyonlu modeller. Lidar, şarj, motor, istasyon ve anakart arızaları. İzmir atölye, Türkiye geneli ücretsiz kargo.",
+  "keywords": "Roborock servisi, Roborock tamiri, Roborock S8 tamiri, Roborock Qrevo tamiri, Roborock istasyon arızası, Roborock lidar arızası, Roborock şarj olmuyor",
+  "eyebrow": "Roborock robot süpürge tamiri",
+  "h1": "*Roborock* Servisi ve Tamiri",
+  "intro": "Roborock S, Q ve Qrevo serisi robot süpürgeler ile Ultra istasyonlu modellerde robot ve istasyon arızalarını kart seviyesinde onarıyoruz. Garantisi bitmiş Roborock cihazınızı Türkiye'nin her yerinden ücretsiz kargo ile gönderebilirsiniz.",
+  "ctaText": "Roborock'um için bilgi al",
+  "sections": [
+    {
+      "title": "Roborock'ta sık görülen arızalar",
+      "text": "Roborock cihazlarda en sık karşılaştığımız sorunlar lidar (lazer mesafe sensörü) hataları, şarj olmama, istasyonu bulamama, tekerlek ve fırça motoru hataları ile Ultra istasyonlarda boşaltma, mop yıkama ve kurutma arızalarıdır.\n\nUygulamada görünen hata mesajı her zaman gerçek nedeni göstermez. Örneğin bir lidar hatası sensörün kendisinden değil, motor sürücüsünden ya da bağlantıdan kaynaklanabilir. Bu yüzden önce ölçüm yapıp sonra onarıyoruz."
+    },
+    {
+      "title": "Roborock Ultra istasyon onarımı",
+      "text": "S7 MaxV Ultra, S8 Pro Ultra, S8 MaxV Ultra ve Qrevo istasyonları; toz boşaltma, mop yıkama, sıcak hava ile kurutma ve otomatik su kitleri içerir. Pompa, vana, sensör ve güç kartı arızalarını onarıyor, tamirden sonra robot ile istasyonu birlikte tüm döngülerde test ediyoruz."
+    }
+  ],
+  "faultsTitle": "Roborock'ta onardığımız arızalar",
+  "faults": [
+    "Lidar / lazer sensör hatası, haritalama yapamama",
+    "Şarj olmama, istasyona dönmeme",
+    "Tekerlek, ana fırça ve yan fırça motoru hataları",
+    "Fan (emiş) motoru arızası",
+    "İstasyon boşaltma yapmıyor",
+    "Mop yıkama, su pompası ve kurutma arızaları",
+    "Su tankı ve sensör algılama hataları",
+    "Anakart ve batarya arızaları"
+  ],
+  "models": "Roborock S5 Max, S6, S7, S7 MaxV, S7 MaxV Ultra, S8, S8+, S8 Pro Ultra, S8 MaxV Ultra, Q5, Q7, Q7 Max, Q8 Max, Qrevo, Qrevo S, Qrevo MaxV ve diğer modeller.",
+  "faq": [
+    { "q": "Roborock'um lidar hatası veriyor, tamir edilir mi?", "a": "Evet. Lidar hataları sensör, sensör motoru, motor sürücüsü veya bağlantıdan kaynaklanabilir. Ölçüm yaparak gerçek nedeni bulup onarıyoruz." },
+    { "q": "Roborock istasyonu boşaltma yapmıyor, ne yapmalıyım?", "a": "Önce toz torbası ve hava kanallarının tıkalı olmadığını kontrol edin. Sorun devam ediyorsa boşaltma fanı veya istasyon kartı arızalı olabilir; robot ve istasyonu birlikte bize gönderebilirsiniz." }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Roborock'un yetkili servisi değildir. Marka ve model adları yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

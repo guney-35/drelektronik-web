@@ -1,0 +1,49 @@
+{
+  "url": "istasyonlu-robot-supurge-servisi",
+  "order": 1,
+  "published": true,
+  "brand": "",
+  "menuTitle": "İstasyonlu Robot Süpürge Servisi",
+  "seoTitle": "Türkiye'nin En İyi İstasyonlu Robot Süpürge Servisi | Dr. Elektronik",
+  "seoDescription": "İstasyonlu robot süpürge tamiri: Roborock, Dreame, Ecovacs, Xiaomi, Narwal. Toz boşaltma, mop yıkama, su pompası, kurutma ve anakart arızaları. Türkiye geneli ücretsiz kargo.",
+  "keywords": "istasyonlu robot süpürge servisi, istasyonlu robot süpürge tamiri, robot süpürge istasyon arızası, mop yıkama istasyonu tamiri, otomatik boşaltma istasyonu tamiri",
+  "eyebrow": "İstasyonlu robot süpürge uzmanı",
+  "h1": "Türkiye'nin En İyi *İstasyonlu Robot Süpürge* Servisi",
+  "intro": "Kendini boşaltan, mopunu yıkayan ve kurutan istasyonlu robot süpürgeler en karmaşık ev robotlarıdır. Robotun ve istasyonun tüm elektronik ve mekanik sistemlerini elektronik mühendisi gözüyle onarıyor, Türkiye'nin her ilinden ücretsiz kargo ile cihaz kabul ediyoruz.",
+  "ctaText": "İstasyonlu robotum için bilgi al",
+  "sections": [
+    {
+      "title": "İstasyonlu robot süpürge neden uzmanlık ister?",
+      "text": "Klasik bir robot süpürge; motorlar, sensörler ve bir anakarttan oluşur. İstasyonlu modellerde buna ikinci bir cihaz eklenir: toz torbasını vakumla boşaltan fan, temiz ve kirli su tankları, mop yıkama pompası, vanalar, sıcak hava ile kurutma ünitesi, bazı modellerde otomatik su dolum-boşaltma kiti ve deterjan dozajlama sistemi.\n\nRobot ile istasyon sürekli haberleşir. Bir sensör yanlış değer okuduğunda ya da bir pompa zayıfladığında cihaz genellikle anlamsız bir hata kodu verir. Bu yüzden pek çok servis istasyonlu modelleri kabul etmez ya da sadece pahalı parça değişimi önerir. Biz arızanın gerçek kaynağını ölçüm yaparak buluyoruz."
+    },
+    {
+      "title": "Parça değiştirmeden önce arızayı buluyoruz",
+      "text": "Elektronik mühendisi olarak arızayı kart seviyesinde inceliyoruz: motor sürücü entegreleri, güç katı, şarj devresi, sensör hatları ve haberleşme. Çoğu durumda sorun, tüm kartı ya da istasyonu değiştirmeyi gerektirmeyen tek bir komponenttir.\n\nArıza tespitinden sonra size net bir fiyat bildiriyoruz. Onayınız olmadan hiçbir işlem yapılmaz. Tamirden sonra robot ve istasyon birlikte test edilir: boşaltma, yıkama, kurutma ve şarj döngüleri tek tek çalıştırılır."
+    },
+    {
+      "title": "Türkiye'nin her yerinden ücretsiz kargo",
+      "text": "Atölyemiz İzmir Gaziemir'de. İstanbul, Ankara, Bursa, Antalya ve diğer tüm illerden istasyonlu robot süpürgenizi anlaşmalı kargo firmamız ile ücretsiz gönderebilirsiniz. Göndermeden önce WhatsApp'tan bize cihazınızı ve arızayı yazmanız yeterli; paketleme konusunda da yardımcı oluyoruz."
+    }
+  ],
+  "faultsTitle": "Onardığımız istasyon ve robot arızaları",
+  "faults": [
+    "İstasyon toz torbasını boşaltmıyor, boşaltma fanı çalışmıyor",
+    "Mop yıkama yapmıyor, su pompası arızası",
+    "Temiz su tankını algılamıyor, kirli su tankı hatası",
+    "Kurutma fanı ve ısıtıcı çalışmıyor",
+    "Otomatik su dolum / boşaltma kiti arızası",
+    "Robot istasyona dönmüyor ya da şarj olmuyor",
+    "İstasyon şarj kontakları ve güç kartı arızası",
+    "Lidar (lazer mesafe sensörü), kamera ve engel sensörü hataları",
+    "Mop kaldırma ve mop döndürme motoru arızaları",
+    "Anakart, motor sürücü ve batarya arızaları"
+  ],
+  "models": "Roborock S7 MaxV Ultra, S8 Pro Ultra, S8 MaxV Ultra, Qrevo serisi · Dreame L10s Ultra, L20 Ultra, X30 Ultra, X40 Ultra · Ecovacs Deebot T20 Omni, T30 Omni, X1 Omni, X2 Omni · Xiaomi X10+, X20+ · Narwal Freo · iRobot Roomba Combo j7+, j9+ ve diğer istasyonlu modeller.",
+  "faq": [
+    { "q": "İstasyonlu robot süpürgemi kargoyla gönderebilir miyim?", "a": "Evet. Türkiye'nin her ilinden anlaşmalı kargo firmamız ile ücretsiz gönderim yapabilirsiniz. Robotu ve istasyonu birlikte göndermeniz arıza tespiti için en doğrusudur." },
+    { "q": "Sadece istasyon arızalıysa robotu da göndermem gerekir mi?", "a": "Robot ile istasyon birbirine bağlı çalıştığı için ikisini birlikte göndermenizi öneriyoruz. Böylece tamirden sonra tüm döngüleri birlikte test edebiliyoruz." },
+    { "q": "Garantisi bitmiş cihazlara bakıyor musunuz?", "a": "Evet. Garanti süresi dolmuş, yetkili serviste tamiri çok pahalı bulunan ya da tamir edilemez denilen cihazları da kabul ediyoruz." },
+    { "q": "Tamir ne kadar sürer?", "a": "Ortalama tamir süresi arızaya ve parça durumuna göre yaklaşık 2 haftadır. Basit arızalar çok daha kısa sürede teslim edilir." }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; adı geçen markaların yetkili servisi değildir. Marka adları yalnızca uyumlu cihazları belirtmek için kullanılmıştır."
+}

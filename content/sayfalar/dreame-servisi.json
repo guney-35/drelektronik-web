@@ -1,0 +1,41 @@
+{
+  "url": "dreame-servisi",
+  "order": 4,
+  "published": true,
+  "brand": "Dreame",
+  "menuTitle": "Dreame Servisi",
+  "seoTitle": "Dreame Servisi ve Tamiri | L10s, L20, X30, X40 Ultra | Dr. Elektronik",
+  "seoDescription": "Dreame robot süpürge tamiri: L10s Ultra, L20 Ultra, X30 Ultra, X40 Ultra ve diğer modeller. İstasyon, mop, lidar, şarj ve anakart arızaları. Türkiye geneli ücretsiz kargo.",
+  "keywords": "Dreame servisi, Dreame tamiri, Dreame L20 Ultra tamiri, Dreame X40 Ultra tamiri, Dreame L10s Ultra tamiri, Dreame istasyon arızası, Dreame robot süpürge tamiri",
+  "eyebrow": "Dreame robot süpürge tamiri",
+  "h1": "*Dreame* Servisi ve Tamiri",
+  "intro": "Dreame L ve X serisi Ultra istasyonlu robot süpürgelerde robot, istasyon ve mop sistemlerinin tüm arızalarını onarıyoruz. Garantisi bitmiş Dreame cihazınızı İzmir'deki atölyemize getirebilir ya da ücretsiz kargo ile gönderebilirsiniz.",
+  "ctaText": "Dreame'im için bilgi al",
+  "sections": [
+    {
+      "title": "Dreame'de sık görülen arızalar",
+      "text": "Dreame Ultra modellerde mop kaldırma ve uzatma mekanizmaları, sıcak su ile mop yıkama, kurutma ve otomatik deterjan sistemleri bulunur. Bu sistemlerin her biri ayrı motor, pompa ve sensörlerle çalışır.\n\nEn sık gördüğümüz sorunlar; istasyonun su tanklarını algılamaması, mop yıkama yapmaması, robotun istasyona yanaşamaması, lidar ve engel sensörü hataları ile şarj ve anakart arızalarıdır."
+    },
+    {
+      "title": "Ölçümle tespit, onayla onarım",
+      "text": "Cihazı açıp kart seviyesinde ölçüm yaparak arızanın kaynağını buluyoruz. Size net fiyat bildirdikten sonra, onayınızla onarıma başlıyoruz. Tamirden sonra robot ve istasyon birlikte tüm temizlik döngülerinde test edilir."
+    }
+  ],
+  "faultsTitle": "Dreame'de onardığımız arızalar",
+  "faults": [
+    "İstasyon temiz / kirli su tankını algılamıyor",
+    "Mop yıkama ve sıcak su sistemi arızası",
+    "Kurutma fanı ve ısıtıcı çalışmıyor",
+    "Mop kaldırma / uzatma motoru arızası",
+    "Toz boşaltma yapmıyor",
+    "Lidar ve 3D engel sensörü hataları",
+    "Şarj olmama, istasyona dönmeme",
+    "Anakart, motor sürücü ve batarya arızaları"
+  ],
+  "models": "Dreame D9, D10 Plus, L10 Pro, L10s Ultra, L10s Pro Ultra Heat, L20 Ultra, L40 Ultra, X30 Ultra, X40 Ultra ve diğer modeller.",
+  "faq": [
+    { "q": "Dreame istasyonum su tankını algılamıyor, tamir edilir mi?", "a": "Evet. Bu sorun genellikle tank sensörü, pompa veya istasyon kartından kaynaklanır. Ölçüm yaparak tespit edip onarıyoruz." },
+    { "q": "Dreame L20 Ultra mop yıkamıyor, ne olabilir?", "a": "Su pompası, vana, su hattında tıkanma ya da istasyon kartı arızası olabilir. Robotu ve istasyonu birlikte göndermenizi öneriyoruz." }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dreame'in yetkili servisi değildir. Marka ve model adları yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

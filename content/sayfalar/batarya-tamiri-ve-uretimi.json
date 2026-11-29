@@ -1,0 +1,46 @@
+{
+  "url": "batarya-tamiri-ve-uretimi",
+  "order": 5,
+  "published": true,
+  "brand": "",
+  "menuTitle": "Batarya Tamiri ve Üretimi",
+  "seoTitle": "Batarya Tamiri ve Üretimi İzmir | Robot Süpürge, Dyson, Scooter",
+  "seoDescription": "Robot süpürge, Dyson, elektrikli scooter ve e-bisiklet batarya yenileme. İhtiyaca özel lityum batarya paketi üretimi; punta kaynak, BMS kontrolü ve kapasite testi. İzmir Gaziemir.",
+  "keywords": "batarya tamiri, batarya üretimi, batarya yenileme İzmir, robot süpürge batarya yenileme, Dyson batarya yenileme, scooter batarya tamiri, e-bisiklet batarya, lityum batarya paketi üretimi",
+  "eyebrow": "Lityum batarya uzmanı",
+  "h1": "*Batarya Tamiri* ve Üretimi",
+  "intro": "Şarjı çabuk biten, hiç şarj olmayan ya da yük altında kapanan bataryaları kaliteli hücrelerle yeniliyor; ihtiyacınıza özel lityum batarya paketi üretiyoruz. Robot süpürge, Dyson, elektrikli scooter, e-bisiklet ve özel cihazlar için.",
+  "ctaText": "Bataryam için bilgi al",
+  "sections": [
+    {
+      "title": "Batarya neden bozulur?",
+      "text": "Lityum iyon batarya paketleri seri ve paralel bağlanmış hücrelerden ve bunları koruyan bir BMS (batarya yönetim) kartından oluşur. Zamanla hücrelerin kapasitesi düşer ve hücreler arasındaki denge bozulur. Tek bir zayıf hücre bile tüm paketin erken kapanmasına neden olur. BMS kartı da aşırı deşarj ya da kısa devre sonrası kendini kilitleyebilir.\n\nArızalı bir paketi açıp her hücreyi ayrı ayrı ölçüyor, sorunun hücrelerden mi yoksa koruma kartından mı kaynaklandığını tespit ediyoruz."
+    },
+    {
+      "title": "Doğru ve güvenli yöntemle yenileme",
+      "text": "Hücreler birbirine lehim ile değil, punta kaynağı ile birleştirilir; lehimin ısısı hücrelere zarar verir. Kaliteli ve eşleştirilmiş hücreler kullanıyor, BMS kartını kontrol ediyor ya da yeniliyoruz. Paket, kullanıma verilmeden önce şarj-deşarj ve kapasite testinden geçirilir."
+    },
+    {
+      "title": "İhtiyaca özel batarya paketi üretimi",
+      "text": "Piyasada bulunmayan ya da üretimi durdurulmuş cihazlar için gerilim, kapasite ve ölçü ihtiyacınıza göre özel lityum batarya paketi tasarlayıp üretiyoruz. Elektrikli scooter ve e-bisikletlerde menzili artırmak için daha yüksek kapasiteli paketler de hazırlayabiliyoruz."
+    }
+  ],
+  "faultsTitle": "Batarya hizmetlerimiz",
+  "faults": [
+    "Robot süpürge batarya yenileme",
+    "Dyson V serisi batarya yenileme",
+    "Elektrikli scooter batarya tamiri ve yenileme",
+    "E-bisiklet batarya tamiri, kapasite artırma",
+    "BMS (koruma kartı) arızası onarımı",
+    "Kilitlenmiş / şarj olmayan batarya kurtarma",
+    "İhtiyaca özel lityum batarya paketi üretimi",
+    "Kapasite ölçümü ve hücre dengeleme"
+  ],
+  "models": "",
+  "faq": [
+    { "q": "Bataryamı yenilemek yenisini almaktan ucuz mu?", "a": "Çoğu durumda evet. Özellikle orijinal yedek bataryası bulunmayan ya da çok pahalı olan cihazlarda hücre yenileme ekonomik bir çözümdür. Tespitten sonra size net fiyat bildiriyoruz." },
+    { "q": "Scooter bataryamın menzilini artırabilir misiniz?", "a": "Gövde ölçüleri ve kontrol kartı uygun olduğunda daha yüksek kapasiteli paket üretebiliyoruz. Cihazınızı inceledikten sonra seçenekleri anlatıyoruz." },
+    { "q": "Batarya üretiminde hangi hücreleri kullanıyorsunuz?", "a": "Kaliteli, kapasitesi test edilmiş ve birbiriyle eşleştirilmiş lityum iyon hücreler kullanıyoruz. Hücreler punta kaynağı ile birleştirilir." }
+  ],
+  "disclaimer": ""
+}

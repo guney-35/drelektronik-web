@@ -8,11 +8,21 @@ const ROOT = __dirname;
 const OUT = path.join(ROOT, "dist");
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "content", f), "utf8"));
 
+const pagesDir = path.join(ROOT, "content", "sayfalar");
+const sayfalar = fs.existsSync(pagesDir)
+  ? fs.readdirSync(pagesDir).filter((f) => f.endsWith(".json")).map((f) => {
+      const p = JSON.parse(fs.readFileSync(path.join(pagesDir, f), "utf8"));
+      p._file = f.replace(/\.json$/, "");
+      return p;
+    })
+  : [];
+
 const content = {
   isletme: read("isletme.json"),
   seo: read("seo.json"),
   anasayfa: read("anasayfa.json"),
-  entegrasyon: read("entegrasyon.json")
+  entegrasyon: read("entegrasyon.json"),
+  sayfalar
 };
 
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -25,6 +35,12 @@ for (const dir of ["css", "js", "img", "admin"]) {
 fs.copyFileSync(path.join(ROOT, "favicon.svg"), path.join(OUT, "favicon.svg"));
 
 fs.writeFileSync(path.join(OUT, "index.html"), render(content));
+for (const { slug, page } of render.pages(content)) {
+  const dir = path.join(OUT, slug);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "index.html"), render.service(content, page));
+  console.log("  sayfa: /" + slug + "/");
+}
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), render.sitemap(content));
 fs.writeFileSync(path.join(OUT, "robots.txt"), render.robots(content));
 
