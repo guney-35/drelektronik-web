@@ -286,3 +286,5 @@ h3{font-size:1.2rem;margin-bottom:.4rem}
   .float-card--a{left:0}.float-card--b{right:0}
   .btn{white-space:normal}
 }
+.page-hero--404{padding:clamp(4rem,10vw,7rem) 0;text-align:left}
+.page-hero--404 .pill-links{margin-top:2.5rem}

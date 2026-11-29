@@ -73,7 +73,7 @@
     out.push('<meta property="og:description" content="' + esc(o.description) + '">');
     out.push('<meta property="og:url" content="' + esc(o.canonical) + '">');
     if (X.ogImg) out.push('<meta property="og:image" content="' + esc(X.ogImg) + '"><meta name="twitter:card" content="summary_large_image">');
-    out.push('<link rel="icon" href="/favicon.svg" type="image/svg+xml">');
+    out.push('<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">');
     out.push('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>');
     out.push('<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">');
     out.push('<link rel="stylesheet" href="/css/style.css">');
@@ -369,6 +369,25 @@
     '<symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>' +
     "</svg>";
 
+  /* ================= 404 SAYFASI ================= */
+  function renderNotFound(c) {
+    var X = common(c), b = X.b;
+    var out = [];
+    out.push(headHtml(X, { title: "Sayfa bulunamadı | " + b.shortName, description: "Aradığınız sayfa bulunamadı. " + (X.s.description || ""), canonical: X.url, ld: [] })
+      .replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex, follow">'));
+    out.push(headerHtml(X));
+    out.push('<main id="main"><section class="page-hero page-hero--404"><div class="hero__grid" aria-hidden="true"></div><div class="wrap">' +
+      '<p class="hero__kicker">Hata 404</p><h1>Aradığınız sayfa <span class="hl">bulunamadı</span></h1>' +
+      '<p class="lead">Sayfa taşınmış ya da adresi yanlış yazılmış olabilir. Aşağıdaki hizmetlerimizden birine göz atabilir veya bize doğrudan yazabilirsiniz.</p>' +
+      '<div class="hero__cta"><a class="btn btn--primary" href="/">Ana Sayfaya Dön</a>' + X.waBtn("btn--ghost", "WhatsApp'tan Yaz") + "</div>" +
+      (X.pages.length ? '<div class="pill-links">' + X.pages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("") + "</div>" : "") +
+      "</div></section></main>");
+    out.push(footerHtml(X));
+    out.push(tailHtml(X));
+    return out.join("\n");
+  }
+
+  render.notFound = renderNotFound;
   render.service = renderService;
   render.pages = function (c) { return common(c).pages.map(function (p) { return { slug: slugOf(p), page: p }; }); };
   render.sitemap = function (c) {

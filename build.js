@@ -32,7 +32,10 @@ for (const dir of ["css", "js", "img", "admin"]) {
   const src = path.join(ROOT, dir);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(OUT, dir), { recursive: true });
 }
-fs.copyFileSync(path.join(ROOT, "favicon.svg"), path.join(OUT, "favicon.svg"));
+for (const f of ["favicon.svg", "apple-touch-icon.png"]) {
+  if (fs.existsSync(path.join(ROOT, f))) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
+}
+fs.writeFileSync(path.join(OUT, "404.html"), render.notFound(content));
 
 fs.writeFileSync(path.join(OUT, "index.html"), render(content));
 for (const { slug, page } of render.pages(content)) {
