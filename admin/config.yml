@@ -214,7 +214,7 @@ collections:
       - { name: url, label: "Sayfa adresi (URL)", widget: string, pattern: ["^[a-z0-9-]+$", "Sadece küçük harf, rakam ve tire (-) kullanın. Türkçe karakter kullanmayın."], hint: "Örn: dyson-tamiri → robotsupurgetamiri.com/dyson-tamiri/ — Yayınlandıktan sonra değiştirmemeniz önerilir." }
       - { name: published, label: "Yayında", widget: boolean, default: true }
       - { name: order, label: "Menüdeki sırası", widget: number, value_type: int, default: 10 }
-      - { name: brand, label: "Marka (varsa)", widget: string, required: false, hint: "Ana sayfadaki marka şeridinde bu markanın adı bu sayfaya link olur. Örn: Dyson" }
+      - { name: brand, label: "Marka(lar) (varsa)", widget: string, required: false, hint: "Ana sayfadaki marka şeridinde bu markaların adı bu sayfaya link olur. Birden fazlaysa virgülle ayırın. Örn: Philips, De'Longhi, Siemens" }
       - { name: seoTitle, label: "Google başlığı", widget: string, hint: "En fazla ~65 karakter" }
       - { name: seoDescription, label: "Google açıklaması", widget: text, hint: "En fazla ~160 karakter" }
       - { name: keywords, label: "Anahtar kelimeler (virgülle)", widget: text, required: false }
@@ -232,7 +232,8 @@ collections:
           - { name: text, label: "Metin", widget: text, hint: "Yeni paragraf için bir satır boşluk bırakın" }
       - { name: faultsTitle, label: "Liste başlığı", widget: string, required: false }
       - { name: faults, label: "Liste maddeleri (arızalar / hizmetler)", widget: list, required: false, field: { name: item, label: Madde, widget: string } }
-      - { name: models, label: "Modeller", widget: text, required: false }
+      - { name: modelsTitle, label: "Modeller başlığı", widget: string, required: false, hint: "Boş bırakılırsa: Sık tamir ettiğimiz modeller" }
+      - { name: models, label: "Modeller", widget: text, required: false, hint: "Yeni paragraf için bir satır boşluk bırakın" }
       - name: faq
         label: "Sıkça sorulan sorular"
         label_singular: "soru"

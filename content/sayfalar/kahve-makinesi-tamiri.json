@@ -1,0 +1,66 @@
+{
+  "url": "kahve-makinesi-tamiri",
+  "order": 3,
+  "published": true,
+  "brand": "Philips, Saeco, De'Longhi, Siemens, Bosch, Jura, Krups, Melitta, Nivona, Gaggia, Sage",
+  "menuTitle": "Kahve Makinesi Tamiri",
+  "seoTitle": "Kahve Makinesi Tamiri İzmir | Philips, De'Longhi, Siemens",
+  "seoDescription": "Philips, De'Longhi, Siemens, Jura, Saeco espresso ve tam otomatik kahve makinesi tamiri: pompa, ısıtıcı, demleme ünitesi, anakart. Ücretsiz kargo.",
+  "keywords": "kahve makinesi tamiri, kahve makinesi tamiri izmir, espresso makinesi tamiri, tam otomatik kahve makinesi tamiri, philips kahve makinesi tamiri, delonghi kahve makinesi tamiri, siemens kahve makinesi tamiri, bosch kahve makinesi tamiri, jura kahve makinesi tamiri, saeco tamiri, krups kahve makinesi tamiri, melitta kahve makinesi tamiri, kahve makinesi servisi, kahve makinesi kireç temizliği",
+  "eyebrow": "Philips, De'Longhi, Siemens ve tüm markalar",
+  "h1": "*Kahve Makinesi* Tamiri",
+  "intro": "Philips, De'Longhi, Siemens, Bosch, Jura, Saeco ve diğer tüm markaların tam otomatik ve manuel espresso makinelerini onarıyoruz. Kahveniz akmıyor, makine su sızdırıyor, ısıtmıyor ya da ekranda uyarı ışıkları yanıp sönüyorsa cihazınızı İzmir'deki atölyemize getirebilir veya Türkiye'nin her ilinden ücretsiz kargo ile gönderebilirsiniz.",
+  "ctaText": "Kahve makinem için bilgi al",
+  "sections": [
+    {
+      "title": "Tüm markalarda kahve makinesi tamiri",
+      "text": "Marka bağımsız çalışıyoruz. En sık tamir ettiğimiz markalar Philips, De'Longhi ve Siemens; bunların yanında Bosch, Jura, Saeco, Krups, Melitta, Nivona, Gaggia ve Sage marka makineleri de onarıyoruz. Tam otomatik (çekirdekten fincana) makineler, manuel espresso makineleri ve kapsüllü makineler hizmet kapsamımızda.\n\nMarkalar farklı olsa da bu makinelerin temel yapısı benzerdir. Bu yüzden servisi bulunmayan, garantisi bitmiş ya da yetkili serviste tamiri çok pahalı bulunan makineleri de güvenle onarabiliyoruz."
+    },
+    {
+      "title": "Tam otomatik espresso makineleri neden arızalanır?",
+      "text": "Tam otomatik espresso makineleri; çekirdeği öğüten bir öğütücü, kahveyi sıkıştırıp demleyen bir demleme ünitesi, suyu basınçla gönderen bir pompa, suyu ısıtan bir ısıtıcı (termoblok), akış ölçer, vanalar ve bunların hepsini yöneten bir anakarttan oluşur.\n\nEn sık görülen arızaların başında kireçlenme gelir. Kireç su yollarını, ısıtıcıyı ve vanaları tıkar; pompa zorlanır ve zamanla arızalanır. Demleme ünitesinin kirli ya da yağsız kalması, öğütücüye taş veya yabancı cisim kaçması ve nem nedeniyle anakartta oluşan oksitlenme de sık karşılaştığımız sorunlardır."
+    },
+    {
+      "title": "Ölçerek tespit, gerekeni onarım",
+      "text": "Makineyi açıp su devresini, pompayı, ısıtıcıyı, sensörleri ve anakartı ölçüm yaparak kontrol ediyoruz. Ekrandaki uyarı her zaman arızanın gerçek kaynağını göstermez; örneğin \"su tankını doldurun\" uyarısı tank sensöründen değil, akış ölçerden ya da pompadan kaynaklanabilir.\n\nArıza tespitinden sonra size net fiyat bildiriyoruz, onayınızla onarıma başlıyoruz. Onarılan her makinenin kireç temizliği yapılır, demleme ünitesi temizlenip yağlanır ve teslimden önce kahve, sıcak su ve süt köpürtme fonksiyonları test edilir."
+    },
+    {
+      "title": "Elektronik kart arızalarında uzmanız",
+      "text": "Elektronik mühendisi olarak, pek çok serviste \"kart değişmeli\" denilen arızaları komponent seviyesinde onarıyoruz. Açılmayan, kendiliğinden kapanan, tuşlara tepki vermeyen ya da ekranı yanmayan makinelerde güç kartı ve anakart onarımıyla, pahalı kart değişimine gerek kalmadan çözüm üretiyoruz."
+    }
+  ],
+  "faultsTitle": "Kahve makinelerinde onardığımız arızalar",
+  "faults": [
+    "Kahve akmıyor ya da damla damla akıyor",
+    "Pompa çalışıyor ama su gelmiyor, pompa arızası",
+    "Su ısınmıyor, ısıtıcı (termoblok) arızası",
+    "Demleme ünitesi sıkışması, takılmıyor ya da dönmüyor",
+    "Öğütücü çalışmıyor, çekirdek öğütmüyor",
+    "Altından ya da içinden su sızdırma",
+    "Uyarı ışıkları yanıp sönüyor, hata kodu veriyor",
+    "Süt köpürtücü (LatteGo, LatteCrema vb.) çalışmıyor",
+    "Makine açılmıyor, kendiliğinden kapanıyor",
+    "Kireçlenme, tıkanma ve genel bakım"
+  ],
+  "modelsTitle": "Tamir ettiğimiz markalar ve modeller",
+  "models": "Philips: Seri 1200, 2200, 3200, 4300, 5400, 5500 ve LatteGo modelleri\n\nDe'Longhi: Magnifica S, Magnifica Evo, Dinamica, Dinamica Plus, Eletta Explore, Rivelia, PrimaDonna; Dedica ve La Specialista manuel espresso makineleri\n\nSiemens: EQ.3, EQ.5, EQ.6, EQ.9, EQ.500, EQ.700 serileri\n\nBosch: VeroCup, VeroCafe, VeroAroma ve Seri 4, 6, 8 tam otomatik makineler\n\nJura: E, ENA, S, J ve Z serileri\n\nSaeco: PicoBaristo, Incanto, Xelsis, GranAroma\n\nDiğer markalar: Krups (Evidence, Arabica), Melitta (Caffeo Solo, Barista, Latticia), Nivona (CafeRomatica), Gaggia (Brera, Cadorna, Magenta), Sage (Barista Express, Barista Pro) ve kapsüllü makineler.",
+  "faq": [
+    {
+      "q": "Hangi marka kahve makinelerini tamir ediyorsunuz?",
+      "a": "Marka bağımsız çalışıyoruz. Philips, De'Longhi, Siemens, Bosch, Jura, Saeco, Krups, Melitta, Nivona, Gaggia ve Sage başta olmak üzere tüm markaların tam otomatik ve manuel espresso makinelerini onarıyoruz."
+    },
+    {
+      "q": "Kahve makinem kahve akıtmıyor, tamir edilir mi?",
+      "a": "Evet. Bu sorun çoğunlukla kireçlenme, demleme ünitesinin kirlenmesi, pompa veya akış ölçer arızasından kaynaklanır. Ölçüm yaparak nedeni bulup onarıyoruz."
+    },
+    {
+      "q": "Kireç temizliği ve bakım yapıyor musunuz?",
+      "a": "Evet. Onarılan her makinenin kireç temizliğini yapıyor, demleme ünitesini temizleyip yağlıyoruz. Sadece bakım için de cihaz kabul ediyoruz."
+    },
+    {
+      "q": "Şehir dışından kahve makinesi gönderebilir miyim?",
+      "a": "Evet. Türkiye'nin her ilinden anlaşmalı kargo ile ücretsiz gönderim yapabilirsiniz. Göndermeden önce su tankını ve damla tepsisini boşaltıp makineyi iyi paketlemenizi öneriyoruz."
+    }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; adı geçen markaların yetkili servisi değildir. Marka ve model adları yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

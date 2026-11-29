@@ -55,6 +55,9 @@
     "iRobot Roomba",
     "Dyson",
     "Philips",
+    "De'Longhi",
+    "Siemens",
+    "Jura",
     "Samsung",
     "Tefal",
     "Eureka",
@@ -155,9 +158,9 @@
     {
       "icon": "coffee",
       "featured": false,
-      "page": "philips-kahve-makinesi-tamiri",
-      "title": "Philips Kahve Makinesi Tamiri",
-      "text": "Philips ve Saeco tam otomatik espresso makinelerinde demleme ünitesi, pompa, ısıtıcı, öğütücü ve anakart arızaları. Kireç temizliği ve bakım.",
+      "page": "kahve-makinesi-tamiri",
+      "title": "Kahve Makinesi Tamiri",
+      "text": "Philips, De'Longhi, Siemens, Bosch, Jura, Saeco ve tüm markalarda espresso makinesi tamiri: demleme ünitesi, pompa, ısıtıcı, öğütücü ve anakart arızaları. Kireç temizliği ve bakım.",
       "items": []
     },
     {

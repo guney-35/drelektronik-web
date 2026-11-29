@@ -17,6 +17,8 @@
   function two(s) { var p = String(s || "").split("|"); return "<strong>" + esc(p[0]) + "</strong><span>" + esc(p[1] || "") + "</span>"; }
   /* boş satırla ayrılmış metni paragraflara böler */
   function paras(s) { return String(s || "").split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join(""); }
+  /* "Philips, De'Longhi" gibi virgüllü marka listesini küçük harfli diziye çevirir */
+  function brandsOf(p) { return String(p.brand || "").split(",").map(function (s) { return s.trim().toLowerCase(); }).filter(Boolean); }
   function slugOf(p) { return String(p.url || p._file || "").replace(/^\/+|\/+$/g, ""); }
 
   var DAY_TR = { Monday: "Pzt", Tuesday: "Sal", Wednesday: "Çar", Thursday: "Per", Friday: "Cum", Saturday: "Cmt", Sunday: "Paz" };
@@ -197,7 +199,7 @@
       '<div class="float-card float-card--b" aria-hidden="true">' + two(hero.floatB) + "</div>" +
       "</div></div>" +
       '<div class="wrap brands" aria-label="Tamir ettiğimiz markalar">' + brands.map(function (x) {
-        var bp = X.pages.filter(function (p) { return p.brand && String(p.brand).toLowerCase() === String(x).toLowerCase(); })[0];
+        var bp = X.pages.filter(function (p) { return brandsOf(p).indexOf(String(x).toLowerCase()) !== -1; })[0];
         return bp ? '<a href="/' + esc(slugOf(bp)) + '/">' + esc(x) + "</a>" : "<span>" + esc(x) + "</span>";
       }).join("") + "</div>" +
       "</section>");
@@ -287,7 +289,8 @@
       provider: X.provider,
       areaServed: [{ "@type": "City", name: b.city }, { "@type": "Country", name: "Türkiye" }]
     };
-    if (p.brand) svcLd.brand = { "@type": "Brand", name: p.brand };
+    var bl = String(p.brand || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+    if (bl.length) svcLd.brand = bl.map(function (n) { return { "@type": "Brand", name: n }; });
     var crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Ana Sayfa", item: X.url },
       { "@type": "ListItem", position: 2, name: name, item: url }] };

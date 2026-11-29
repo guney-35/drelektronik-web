@@ -10,6 +10,19 @@
   [headers.values]
     X-Robots-Tag = "noindex"
 
+# Adı değişen sayfalar
+[[redirects]]
+  from = "/philips-kahve-makinesi-tamiri/*"
+  to = "/kahve-makinesi-tamiri/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/philips-kahve-makinesi-tamiri"
+  to = "/kahve-makinesi-tamiri/"
+  status = 301
+  force = true
+
 # Ek alan adları ve Netlify adresi → ana adrese kalıcı (301) yönlendirme
 
 [[redirects]]
