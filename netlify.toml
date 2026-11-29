@@ -84,3 +84,51 @@
   to = "https://robotsupurgetamiri.com/:splat"
   status = 301
   force = true
+
+[[redirects]]
+  from = "https://izmirrobotsupurgetamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://izmirrobotsupurgetamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.izmirrobotsupurgetamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.izmirrobotsupurgetamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://izmirdysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://izmirdysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.izmirdysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.izmirdysontamiri.com/*"
+  to = "https://robotsupurgetamiri.com/:splat"
+  status = 301
+  force = true
