@@ -30,6 +30,10 @@ h3{font-size:1.2rem;margin-bottom:.4rem}
 .btn--ghost{border-color:var(--line);background:rgba(255,255,255,.03)}
 .btn--ghost:hover{border-color:var(--accent)}
 .btn--wa{background:var(--wa);color:#05290f}
+.btn--ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff}
+.btn--map{background:#4285f4;color:#fff}
+.nav__actions{display:flex;align-items:center;gap:.5rem}
+@media (max-width:1240px){.nav .btn--ig span,.nav .btn--map span{display:none}.nav .btn--ig,.nav .btn--map{padding:.55rem}}
 .btn--sm{padding:.55rem 1rem;font-size:.9rem}
 
 /* nav */
@@ -258,8 +262,14 @@ h3{font-size:1.2rem;margin-bottom:.4rem}
   .cta-band{padding:1.6rem}
   .nav.is-open .nav__links{transform:none}
   .nav__toggle{display:flex}
-  .nav .btn--wa span{display:none}
-  .nav .btn--wa{padding:.55rem;margin-left:auto}
+  .nav__inner{gap:.5rem}
+  .nav__toggle{flex-shrink:0}
+  .nav__actions{margin-left:auto;gap:.4rem}
+  .nav .nav__actions .btn span{display:none}
+  .nav .nav__actions .btn{padding:.5rem}
+  .brand{min-width:0}
+  .brand__text{font-size:1.1rem}
+  .brand__mark{width:32px;height:32px}
   .nav.is-open .nav__toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
   .nav.is-open .nav__toggle span:nth-child(2){opacity:0}
   .nav.is-open .nav__toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}

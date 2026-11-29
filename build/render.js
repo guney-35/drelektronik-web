@@ -92,7 +92,11 @@
       '<a class="brand" href="/" aria-label="' + esc(X.b.shortName) + ' ana sayfa">' + BRAND_SVG + "</a>" +
       '<nav class="nav__links" aria-label="Ana menü">' + links +
       '<a href="/#yorumlar">Yorumlar</a><a href="/#surec">Süreç</a><a href="/#instagram">Çalışmalarımız</a><a href="/#sss">SSS</a><a href="/#iletisim">İletişim</a></nav>' +
-      '<a class="btn btn--sm btn--wa" href="' + esc(X.wa) + '" target="_blank" rel="noopener">' + icon("wa") + "<span>WhatsApp</span></a>" +
+      '<div class="nav__actions">' +
+      '<a class="btn btn--sm btn--ig" href="' + esc(X.ig) + '" target="_blank" rel="noopener" aria-label="Instagram">' + icon("ig") + "<span>Instagram</span></a>" +
+      '<a class="btn btn--sm btn--map" href="' + esc(X.maps) + '" target="_blank" rel="noopener" aria-label="Yol tarifi">' + icon("pin") + "<span>Yol Tarifi</span></a>" +
+      '<a class="btn btn--sm btn--wa" href="' + esc(X.wa) + '" target="_blank" rel="noopener" aria-label="WhatsApp">' + icon("wa") + "<span>WhatsApp</span></a>" +
+      "</div>" +
       '<button class="nav__toggle" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span><span></span></button>' +
       "</div></header>";
   }
