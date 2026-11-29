@@ -1,0 +1,191 @@
+# Dr. Elektronik yönetim paneli ayarları (Decap CMS)
+# KURULUM: aşağıdaki "repo" satırına kendi GitHub kullanıcı adınızı yazın.
+backend:
+  name: github
+  repo: guney-35/drelektronik-web
+  branch: main
+  commit_messages:
+    update: "Panelden güncellendi: {{slug}}"
+    uploadMedia: "Görsel yüklendi: {{path}}"
+
+locale: tr
+site_url: https://www.robotsupurgetamiri.com
+display_url: https://www.robotsupurgetamiri.com
+logo_url: /favicon.svg
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: ayarlar
+    label: Site İçeriği
+    editor:
+      preview: false
+    files:
+
+      # ------------------------------------------------------------------
+      - name: isletme
+        label: "1. İşletme Bilgileri"
+        file: content/isletme.json
+        fields:
+          - { name: name, label: "İşletme adı (Google'daki ile birebir aynı olmalı)", widget: string }
+          - { name: shortName, label: "Kısa ad", widget: string }
+          - { name: phoneDisplay, label: "Telefon (görünen)", widget: string, hint: "Örn: 0542 106 22 35" }
+          - { name: phoneIntl, label: "Telefon / WhatsApp (uluslararası, sadece rakam)", widget: string, hint: "Başında 90 olacak şekilde. Örn: 905421062235" }
+          - { name: email, label: "E-posta", widget: string, required: false }
+          - { name: street, label: "Adres (mahalle, cadde, no)", widget: string }
+          - { name: district, label: "İlçe", widget: string }
+          - { name: city, label: "İl", widget: string }
+          - { name: postalCode, label: "Posta kodu", widget: string, required: false }
+          - { name: latitude, label: "Enlem", widget: number, value_type: float }
+          - { name: longitude, label: "Boylam", widget: number, value_type: float }
+          - { name: googleMapsUrl, label: "Google Haritalar linki", widget: string }
+          - { name: instagramUrl, label: "Instagram linki", widget: string }
+          - { name: instagramHandle, label: "Instagram kullanıcı adı (@ olmadan)", widget: string }
+          - { name: whatsappMessage, label: "WhatsApp hazır mesajı", widget: string, required: false }
+          - name: hours
+            label: "Çalışma saatleri"
+            label_singular: "gün grubu"
+            widget: list
+            required: false
+            summary: "{{fields.label}} {{fields.opens}}-{{fields.closes}}"
+            fields:
+              - { name: label, label: "Görünen ad", widget: string, hint: "Örn: Pazartesi - Cuma" }
+              - name: days
+                label: "Günler"
+                widget: select
+                multiple: true
+                options:
+                  - { label: Pazartesi, value: Monday }
+                  - { label: Salı, value: Tuesday }
+                  - { label: Çarşamba, value: Wednesday }
+                  - { label: Perşembe, value: Thursday }
+                  - { label: Cuma, value: Friday }
+                  - { label: Cumartesi, value: Saturday }
+                  - { label: Pazar, value: Sunday }
+              - { name: closed, label: "Kapalı", widget: boolean, default: false, required: false }
+              - { name: opens, label: "Açılış", widget: string, hint: "Örn: 09:00", required: false }
+              - { name: closes, label: "Kapanış", widget: string, hint: "Örn: 19:00", required: false }
+          - { name: hoursNote, label: "Saat girilmediyse gösterilecek not", widget: string, required: false }
+
+      # ------------------------------------------------------------------
+      - name: seo
+        label: "2. Google / SEO ve Puan"
+        file: content/seo.json
+        fields:
+          - { name: googleRating, label: "Google puanı", widget: number, value_type: float, min: 1, max: 5, step: 0.1, required: false, hint: "Örn: 5.0 — Google İşletme profilinizdeki puan" }
+          - { name: googleReviewCount, label: "Google yorum sayısı", widget: number, value_type: int, min: 0, required: false }
+          - { name: title, label: "Sayfa başlığı (Google'da görünen mavi başlık)", widget: string, hint: "En fazla ~65 karakter önerilir" }
+          - { name: description, label: "Sayfa açıklaması (Google'da başlığın altındaki metin)", widget: text, hint: "En fazla ~160 karakter önerilir" }
+          - { name: keywords, label: "Anahtar kelimeler (virgülle)", widget: text, required: false }
+          - { name: businessDescription, label: "İşletme tanıtım cümlesi (alt bilgi ve Google verisi)", widget: text }
+          - { name: ogImage, label: "Paylaşım görseli (WhatsApp/sosyal medyada link önizlemesi, 1200x630)", widget: image, required: false }
+          - { name: siteUrl, label: "Site adresi", widget: string }
+
+      # ------------------------------------------------------------------
+      - name: anasayfa
+        label: "3. Ana Sayfa Metinleri"
+        file: content/anasayfa.json
+        fields:
+          - name: hero
+            label: "Üst bölüm (ilk görünen alan)"
+            widget: object
+            collapsed: false
+            fields:
+              - { name: badge, label: "Slogan (footer ve Google verisi)", widget: string }
+              - { name: subtitle, label: "Küçük üst başlık", widget: string, required: false }
+              - { name: title, label: "Ana başlık", widget: string, hint: "Renkli görünmesini istediğiniz kelimeleri *yıldız* içine alın" }
+              - { name: text, label: "Açıklama", widget: text }
+              - { name: ctaText, label: "WhatsApp buton yazısı", widget: string }
+              - { name: trust, label: "Güven maddeleri", widget: list, field: { name: item, label: Madde, widget: string } }
+              - { name: floatA, label: "Kayan kart 1", widget: string, hint: "Kalın kısım|ince kısım" }
+              - { name: floatB, label: "Kayan kart 2", widget: string, hint: "Kalın kısım|ince kısım" }
+          - { name: brands, label: "Markalar şeridi", widget: list, field: { name: brand, label: Marka, widget: string } }
+          - name: station
+            label: "İstasyonlu robot süpürge bölümü"
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Küçük başlık", widget: string }
+              - { name: title, label: "Başlık", widget: string }
+              - { name: text, label: "Metin", widget: text }
+              - { name: faults, label: "Onarılan arızalar", widget: list, field: { name: fault, label: Arıza, widget: string } }
+              - { name: models, label: "Sık tamir edilen modeller", widget: text, required: false }
+          - name: services
+            label: "Hizmetler"
+            label_singular: "hizmet"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - name: icon
+                label: "İkon"
+                widget: select
+                options:
+                  - { label: "Robot süpürge", value: robot }
+                  - { label: "Dyson / dikey süpürge", value: dyson }
+                  - { label: "İstasyon", value: station }
+                  - { label: "Anakart / çip", value: chip }
+                  - { label: "Batarya", value: battery }
+                  - { label: "Kapı", value: gate }
+                  - { label: "Scooter", value: scooter }
+              - { name: featured, label: "Büyük kart olarak göster", widget: boolean, default: false, required: false }
+              - { name: title, label: "Başlık", widget: string }
+              - { name: text, label: "Açıklama", widget: text }
+              - { name: items, label: "Madde listesi (isteğe bağlı)", widget: list, required: false, field: { name: item, label: Madde, widget: string } }
+          - name: reviews
+            label: "Yorumlar bölümü"
+            widget: object
+            fields:
+              - { name: title, label: "Başlık", widget: string }
+              - { name: text, label: "Metin", widget: text }
+          - name: why
+            label: "Neden biz bölümü"
+            widget: object
+            fields:
+              - { name: title, label: "Başlık", widget: string }
+              - { name: text, label: "Metin", widget: text }
+              - name: items
+                label: "Kutular"
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - name: icon
+                    label: "İkon"
+                    widget: select
+                    options:
+                      - { label: "Mezuniyet kepi", value: cap }
+                      - { label: "Fiyat etiketi", value: tag }
+                      - { label: "Kargo", value: truck }
+                      - { label: "Kalp", value: heart }
+                      - { label: "Onay", value: check }
+                  - { name: title, label: "Başlık", widget: string }
+                  - { name: text, label: "Metin", widget: text }
+          - name: steps
+            label: "Tamir süreci adımları"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Başlık", widget: string }
+              - { name: text, label: "Metin", widget: text }
+          - name: faq
+            label: "Sıkça sorulan sorular"
+            label_singular: "soru"
+            widget: list
+            summary: "{{fields.q}}"
+            fields:
+              - { name: q, label: "Soru", widget: string }
+              - { name: a, label: "Cevap", widget: text }
+          - name: contact
+            label: "İletişim bölümü"
+            widget: object
+            fields:
+              - { name: title, label: "Başlık", widget: string }
+              - { name: text, label: "Metin", widget: text }
+
+      # ------------------------------------------------------------------
+      - name: entegrasyon
+        label: "4. Instagram ve Google Yorum Bağlantıları"
+        file: content/entegrasyon.json
+        fields:
+          - { name: beholdFeedUrl, label: "Instagram akışı (Behold.so JSON feed adresi)", widget: string, required: false, hint: "Örn: https://feeds.behold.so/AbCdEf123" }
+          - { name: instagramPostCount, label: "Gösterilecek Instagram post sayısı", widget: number, value_type: int, min: 3, max: 30, default: 9 }
+          - { name: trustindexScriptUrl, label: "Google yorum widget'ı (Trustindex loader adresi)", widget: string, required: false, hint: "Örn: https://cdn.trustindex.io/loader.js?a1b2c3" }
+          - { name: googleSearchConsoleCode, label: "Google Search Console doğrulama kodu", widget: string, required: false, hint: "Sadece content=\"...\" içindeki kod" }

@@ -1,0 +1,106 @@
+{
+  "hero": {
+    "badge": "Türkiye'nin en iyi istasyonlu robot süpürge servisi",
+    "title": "Türkiye'nin En İyi *İstasyonlu Robot Süpürge* Servisi",
+    "subtitle": "İzmir'de robot süpürge ve Dyson tamiri",
+    "text": "Parça değiştirip geçmiyoruz. Elektronik mühendisi olarak arızayı kart seviyesinde analiz ediyor, cihazınızı gerçekten onarıyoruz. Anakart, batarya ve otomatik kapı motoru kartı tamirinde de yanınızdayız.",
+    "ctaText": "Ücretsiz Ön Bilgi Al",
+    "trust": ["Marka bağımsız servis", "Onayınız olmadan işlem yok", "Türkiye geneli ücretsiz kargo"],
+    "floatA": "Kart seviyesinde|arıza analizi",
+    "floatB": "Türkiye'nin en iyi|istasyonlu robot servisi"
+  },
+  "brands": ["Roborock", "Dreame", "Xiaomi", "Ecovacs", "iRobot Roomba", "Dyson", "Philips", "Samsung", "Tefal", "Eureka", "Narwal"],
+  "station": {
+    "eyebrow": "İstasyonlu Robot Süpürge Uzmanı",
+    "title": "Türkiye'nin en iyi istasyonlu robot süpürge servisi",
+    "text": "Kendini boşaltan, mopunu yıkayan, kurutan ve suyunu kendisi dolduran istasyonlu robot süpürgeler, sıradan bir süpürgeden çok daha karmaşık cihazlardır. Pek çok servisin geri çevirdiği bu modellerde uzmanız. Robotun anakartından istasyonun pompa, vana ve sensörlerine kadar tüm sistemi elektronik mühendisliği bilgisiyle onarıyoruz. Türkiye'nin her ilinden ücretsiz kargo ile gönderilen istasyonlu robot süpürgeleri İzmir'deki atölyemizde tamir ediyoruz.",
+    "faults": [
+      "İstasyon toz torbasını boşaltmıyor",
+      "Mop yıkama / su pompası çalışmıyor",
+      "Temiz su tankını algılamıyor, kirli su hatası",
+      "Kurutma fanı ve ısıtıcı arızası",
+      "Otomatik su dolum-boşaltma kiti arızası",
+      "Robot istasyona dönmüyor, şarj olmuyor",
+      "Lidar, kamera ve engel sensörü hataları",
+      "Anakart, motor sürücü ve güç kartı arızaları"
+    ],
+    "models": "Roborock S7 MaxV Ultra, S8 Pro Ultra, S8 MaxV Ultra, Qrevo serisi · Dreame L10s Ultra, L20 Ultra, X30 Ultra, X40 Ultra · Ecovacs Deebot T20 Omni, T30 Omni, X1 / X2 Omni · Xiaomi X10+, X20+ · Narwal Freo · iRobot Roomba Combo j7+ / j9+"
+  },
+  "services": [
+    {
+      "icon": "robot",
+      "featured": true,
+      "title": "Robot Süpürge Tamiri",
+      "text": "Roborock, Dreame, Xiaomi, Roomba, Ecovacs ve tüm markalarda anakart, motor, sensör, lidar, şarj ve istasyon arızaları. Karmaşık istasyonlu modellerde Türkiye'nin en iyi servisiyiz.",
+      "items": ["Lidar / lazer sensör arızası", "Şarj olmama, istasyonu bulamama", "Fırça, fan ve tekerlek motoru", "İstasyon pompa ve su sistemi"]
+    },
+    {
+      "icon": "dyson",
+      "featured": true,
+      "title": "Dyson Tamiri",
+      "text": "Dyson V8, V10, V11, V12, V15 şarjlı dikey süpürgeler, Airwrap, Supersonic, Corrale, Airstrait ve hava temizleyicilerde profesyonel onarım.",
+      "items": ["Kesik kesik çalışma, açılmama", "Batarya yenileme", "Motor ve kart onarımı", "Tamir edilen dikey süpürgelere ücretsiz temizlik"]
+    },
+    {
+      "icon": "chip",
+      "featured": false,
+      "title": "Elektronik Anakart Tamiri",
+      "text": "Ev aletleri ve elektronik cihaz kartlarında komponent seviyesinde arıza tespiti ve onarım. Kartı çöpe atmadan kurtarıyoruz.",
+      "items": []
+    },
+    {
+      "icon": "battery",
+      "featured": false,
+      "title": "Batarya Tamiri ve Üretimi",
+      "text": "Robot süpürge, Dyson, scooter, e-bisiklet ve özel cihazlar için batarya yenileme; ihtiyaca özel lityum batarya paketi üretimi.",
+      "items": []
+    },
+    {
+      "icon": "gate",
+      "featured": false,
+      "title": "Otomatik Kapı Motoru Kartı",
+      "text": "Bahçe, garaj, sürgülü ve fotoselli kapı motorlarının kontrol kartlarında arıza tespiti ve tamiri. Yeni kart parası ödemeden çözüm.",
+      "items": []
+    },
+    {
+      "icon": "scooter",
+      "featured": false,
+      "title": "Scooter ve E-Bisiklet",
+      "text": "Elektrikli scooter ve bisikletlerde kontrol kartı, şarj ve batarya arızaları. Robot oyuncak ve diğer elektronik cihaz tamirleri.",
+      "items": []
+    }
+  ],
+  "reviews": {
+    "title": "Bizi bir de müşterilerimizden dinleyin",
+    "text": "\"Ücret alana kadar değil, cihazınızdan performans alana kadar yanınızdayız.\" Bu sözün karşılığını Google yorumlarımızda görebilirsiniz."
+  },
+  "why": {
+    "title": "Sorun değil, çözüm üretiyoruz",
+    "text": "Pek çok serviste arızalı cihaz için ilk önerilen şey pahalı bir parça değişimidir. Biz önce arızanın neden oluştuğunu buluyoruz. Elektronik mühendisliği bilgimizle kart üzerindeki gerçek sorunu tespit ediyor, gereksiz masraf çıkarmadan onarıyoruz.",
+    "items": [
+      { "icon": "cap", "title": "Mühendis güvencesi", "text": "Arızalar deneme yanılma ile değil, ölçüm ve analizle çözülür." },
+      { "icon": "tag", "title": "Şeffaf fiyat", "text": "Tespit sonrası net fiyat. Onayınız olmadan hiçbir işlem yapılmaz." },
+      { "icon": "truck", "title": "Ücretsiz kargo", "text": "İl dışından gönderimler için anlaşmalı kargo ile ücretsiz gönderim." },
+      { "icon": "heart", "title": "Satış sonrası destek", "text": "Cihazınız tekrar performans verene kadar yanınızdayız." }
+    ]
+  },
+  "steps": [
+    { "title": "Bize ulaşın", "text": "WhatsApp'tan cihazınızı ve arızayı yazın, ön bilgi verelim." },
+    { "title": "Cihazı getirin veya gönderin", "text": "Gaziemir'deki atölyemize bırakın ya da ücretsiz kargo ile gönderin." },
+    { "title": "Arıza tespiti ve fiyat", "text": "Detaylı tespit sonrası net fiyat bildirilir. Onayınızla tamire başlanır." },
+    { "title": "Test ve teslim", "text": "Onarılan cihaz test edilir, temizlenir ve size teslim edilir." }
+  ],
+  "faq": [
+    { "q": "Türkiye'nin en iyi istasyonlu robot süpürge servisi hangisi?", "a": "Dr. Elektronik, istasyonlu robot süpürgelerde uzmanlaşmış bir elektronik mühendisi servisidir. Roborock, Dreame, Ecovacs, Xiaomi ve Narwal istasyonlu modellerin robot ve istasyon arızalarını kart seviyesinde onarıyor, Türkiye'nin her ilinden ücretsiz kargo ile cihaz kabul ediyoruz." },
+    { "q": "Hangi marka robot süpürgeleri tamir ediyorsunuz?", "a": "Marka bağımsız çalışıyoruz: Roborock, Dreame, Xiaomi, iRobot Roomba, Ecovacs, Philips, Samsung, Tefal ve diğer tüm robot süpürgeler ile istasyonlu modeller." },
+    { "q": "Şehir dışından cihaz gönderebilir miyim?", "a": "Evet. İstanbul, Ankara, Bursa, Antalya dahil Türkiye'nin her ilinden anlaşmalı kargo firmamız ile ücretsiz gönderim yapabilirsiniz. Göndermeden önce WhatsApp'tan bize yazmanız yeterli." },
+    { "q": "Tamir ne kadar sürer?", "a": "Ortalama tamir süresi arızaya ve parça durumuna göre yaklaşık 2 haftadır. Basit arızalar çok daha kısa sürede teslim edilir." },
+    { "q": "Onayım olmadan işlem yapılır mı?", "a": "Hayır. Önce arıza tespiti yapılır, size net fiyat bildirilir ve yalnızca onay vermeniz halinde tamire başlanır." },
+    { "q": "Dyson şarjlı süpürge bataryası yenilenebilir mi?", "a": "Evet. Dyson ve diğer şarjlı süpürge, robot süpürge, scooter ve özel cihaz bataryalarını kaliteli hücrelerle yeniliyor, ihtiyaca özel batarya paketi üretiyoruz." },
+    { "q": "Otomatik kapı motoru kartımı tamir ettirebilir miyim?", "a": "Evet. Bahçe, garaj ve sürgülü kapı motorlarının kontrol kartlarını onarıyoruz. Çoğu durumda yeni kart almaktan çok daha uygun maliyetlidir." }
+  ],
+  "contact": {
+    "title": "Cihazınızı bize getirin",
+    "text": "Atölyemiz İzmir Gaziemir'de. Türkiye'nin her yerinden ücretsiz kargo ile cihaz kabul ediyoruz."
+  }
+}
