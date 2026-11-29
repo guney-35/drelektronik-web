@@ -17,6 +17,19 @@
       "days": [
         "Saturday"
       ]
+    },
+    {
+      "closed": false,
+      "label": "Haftaiçi",
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
     }
   ],
   "phoneDisplay": "0542 106 22 35",
