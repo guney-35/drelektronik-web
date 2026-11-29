@@ -33,7 +33,7 @@ h3{font-size:1.2rem;margin-bottom:.4rem}
 .btn--ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff}
 .btn--map{background:#4285f4;color:#fff}
 .nav__actions{display:flex;align-items:center;gap:.5rem}
-@media (max-width:1240px){.nav .btn--ig span,.nav .btn--map span{display:none}.nav .btn--ig,.nav .btn--map{padding:.55rem}}
+@media (max-width:1240px){.nav .btn--ig span,.nav .btn--map span{display:none}.nav .btn--ig,.nav .btn--map{padding:.55rem}.nav__links{gap:1.2rem}.nav__inner{gap:1rem}}
 .btn--sm{padding:.55rem 1rem;font-size:.9rem}
 
 /* nav */
@@ -251,7 +251,7 @@ h3{font-size:1.2rem;margin-bottom:.4rem}
   .card,.card--feature{grid-column:span 3}
   .steps{grid-template-columns:1fr 1fr}
 }
-@media (max-width:860px){
+@media (max-width:1020px){
   .nav__links{position:fixed;inset:68px 0 auto 0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 16px 1rem;transform:translateY(-120%);transition:transform .25s;margin:0}
   .nav__links a{padding:.9rem 0;border-bottom:1px solid var(--line);color:var(--text)}
   .nav__links{max-height:calc(100vh - 68px);overflow-y:auto}
