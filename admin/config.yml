@@ -9,8 +9,8 @@ backend:
     uploadMedia: "Görsel yüklendi: {{path}}"
 
 locale: tr
-site_url: https://www.robotsupurgetamiri.com
-display_url: https://www.robotsupurgetamiri.com
+site_url: https://robotsupurgetamiri.com
+display_url: https://robotsupurgetamiri.com
 logo_url: /favicon.svg
 media_folder: img/uploads
 public_folder: /img/uploads
