@@ -1,19 +1,33 @@
 {
-  "name": "Robot Süpürge Dyson Tamircisi Dr.Elektronik",
-  "shortName": "Dr. Elektronik",
-  "phoneDisplay": "0542 106 22 35",
-  "phoneIntl": "905421062235",
-  "email": "dr.elektronik35@gmail.com",
+  "hoursNote": "Çalışma saatlerimiz için WhatsApp'tan yazabilirsiniz.",
   "street": "Irmak Mah. Hasangüven Cad. No:69-1D",
-  "district": "Gaziemir",
+  "shortName": "Dr. Elektronik",
+  "phoneIntl": "905421062235",
   "city": "İzmir",
-  "postalCode": "",
+  "name": "Robot Süpürge Dyson Tamircisi Dr.Elektronik",
   "latitude": 38.3257881,
+  "district": "Gaziemir",
   "longitude": 27.1274408,
-  "googleMapsUrl": "https://maps.app.goo.gl/btt8LFwEkzbvBNvG9",
-  "instagramUrl": "https://www.instagram.com/dr.elektronik",
-  "instagramHandle": "dr.elektronik",
+  "hours": [
+    {
+      "closed": false,
+      "label": "Pazartesi-Cuma",
+      "opens": "08:00",
+      "closes": "18:00",
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ]
+    }
+  ],
+  "phoneDisplay": "0542 106 22 35",
   "whatsappMessage": "Merhaba, cihazımın tamiri hakkında bilgi almak istiyorum.",
-  "hours": [],
-  "hoursNote": "Çalışma saatlerimiz için WhatsApp'tan yazabilirsiniz."
+  "postalCode": "",
+  "instagramHandle": "dr.elektronik",
+  "email": "dr.elektronik35@gmail.com",
+  "instagramUrl": "https://www.instagram.com/dr.elektronik",
+  "googleMapsUrl": "https://maps.app.goo.gl/btt8LFwEkzbvBNvG9"
 }
