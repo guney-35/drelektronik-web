@@ -1,0 +1,52 @@
+{
+  "url": "xiaomi-robot-supurge-tamiri",
+  "order": 6,
+  "published": true,
+  "brand": "Xiaomi",
+  "menuTitle": "Xiaomi Robot Süpürge Tamiri",
+  "seoTitle": "Xiaomi Robot Süpürge Tamiri İzmir | Dr. Elektronik",
+  "seoDescription": "Xiaomi robot süpürge tamiri: Mi Robot Vacuum-Mop, S10, S20+, X10+, X20+ ve istasyonlu modeller. Lidar, şarj, motor ve anakart arızaları. Ücretsiz kargo.",
+  "keywords": "Xiaomi robot süpürge tamiri, Xiaomi robot süpürge tamiri İzmir, Xiaomi robot süpürge servisi, Mi Robot Vacuum tamiri, Xiaomi S10 tamiri, Xiaomi X10+ tamiri, Xiaomi X20+ tamiri, Xiaomi robot süpürge şarj olmuyor, Xiaomi lidar arızası",
+  "eyebrow": "Xiaomi robot süpürge tamiri",
+  "h1": "*Xiaomi* Robot Süpürge Tamiri",
+  "intro": "Xiaomi Mi Robot Vacuum, Robot Vacuum-Mop ve istasyonlu X serisi robot süpürgelerde robot ve istasyon arızalarını kart seviyesinde onarıyoruz. Garantisi bitmiş Xiaomi robotunuzu İzmir'deki atölyemize getirebilir ya da Türkiye'nin her ilinden ücretsiz kargo ile gönderebilirsiniz.",
+  "ctaText": "Xiaomi robotum için bilgi al",
+  "sections": [
+    {
+      "title": "Xiaomi robot süpürgelerde sık görülen arızalar",
+      "text": "Xiaomi robot süpürgelerde en sık karşılaştığımız sorunlar lidar (lazer mesafe sensörü) hataları, şarj olmama, istasyona dönememe, tekerlek ve fırça motoru hataları ile sesli uyarı verip duran cihazlardır. İstasyonlu X serisi modellerde bunlara toz boşaltma, mop yıkama ve su sistemi arızaları da eklenir.\n\nUygulamada görünen hata mesajı her zaman arızanın gerçek kaynağını göstermez. Örneğin bir lidar hatası sensörün kendisinden değil, sensör motorundan, motor sürücüsünden ya da bağlantıdan kaynaklanabilir. Bu yüzden önce ölçüm yapıp sonra onarıyoruz."
+    },
+    {
+      "title": "Batarya ve anakart onarımı",
+      "text": "Şarjı çabuk biten ya da hiç şarj olmayan Xiaomi robotlarda batarya paketini kaliteli hücrelerle yeniliyoruz. Açılmayan, kendini kapatan veya tuşlara tepki vermeyen cihazlarda anakart ve güç devresini komponent seviyesinde onarıyor, pahalı kart değişimine gerek bırakmıyoruz."
+    }
+  ],
+  "faultsTitle": "Xiaomi robot süpürgelerde onardığımız arızalar",
+  "faults": [
+    "Lidar / lazer sensör hatası, haritalama yapamama",
+    "Şarj olmama, istasyona dönmeme",
+    "Tekerlek, ana fırça ve yan fırça motoru hataları",
+    "Fan (emiş) motoru arızası",
+    "Batarya arızası, kısa çalışma süresi",
+    "İstasyon boşaltma ve mop yıkama arızaları",
+    "Su tankı ve pompa hataları",
+    "Anakart ve güç kartı arızaları"
+  ],
+  "modelsTitle": "Sık tamir ettiğimiz modeller",
+  "models": "Xiaomi Mi Robot Vacuum, Mi Robot Vacuum-Mop, Mi Robot Vacuum-Mop P, Mi Robot Vacuum-Mop 2 Pro, Robot Vacuum S10, S10+, S12, S20+, E10, E12, X10, X10+, X20+ ve diğer Xiaomi robot süpürge modelleri.",
+  "faq": [
+    {
+      "q": "Xiaomi robot süpürgem lidar hatası veriyor, tamir edilir mi?",
+      "a": "Evet. Lidar hataları sensör, sensör motoru, motor sürücüsü veya bağlantıdan kaynaklanabilir. Ölçüm yaparak gerçek nedeni bulup onarıyoruz."
+    },
+    {
+      "q": "Xiaomi robot süpürgem şarj olmuyor, ne yapmalıyım?",
+      "a": "Önce şarj kontaklarını temizleyin. Sorun devam ediyorsa batarya, şarj devresi veya istasyon kartı arızalı olabilir; robotu ve istasyonu birlikte bize gönderebilirsiniz."
+    },
+    {
+      "q": "Şehir dışından Xiaomi robot süpürge gönderebilir miyim?",
+      "a": "Evet. Türkiye'nin her ilinden anlaşmalı kargo ile ücretsiz gönderim yapabilirsiniz. Göndermeden önce WhatsApp'tan bize yazmanız yeterli."
+    }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Xiaomi'nin yetkili servisi değildir. Marka ve model adları yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

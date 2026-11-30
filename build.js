@@ -43,7 +43,11 @@ if (siteHost) fs.writeFileSync(path.join(OUT, "CNAME"), siteHost + "\n");
 fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
 
 /* Adı değişen sayfalar: eski adresten yenisine yönlendiren küçük sayfalar */
-const moved = { "philips-kahve-makinesi-tamiri": "kahve-makinesi-tamiri" };
+const moved = {
+  "philips-kahve-makinesi-tamiri": "kahve-makinesi-tamiri",
+  "roborock-servisi": "roborock-robot-supurge-tamiri",
+  "dreame-servisi": "dreame-robot-supurge-tamiri"
+};
 for (const [from, to] of Object.entries(moved)) {
   const url = "/" + to + "/";
   const html = '<!doctype html><html lang="tr"><head><meta charset="utf-8">' +

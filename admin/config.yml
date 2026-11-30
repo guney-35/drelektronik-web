@@ -102,13 +102,21 @@ collections:
               - { name: trust, label: "Güven maddeleri", widget: list, field: { name: item, label: Madde, widget: string }, collapsed: false, label_singular: "madde" }
               - { name: floatA, label: "Kayan kart 1", widget: string, hint: "Kalın kısım|ince kısım" }
               - { name: floatB, label: "Kayan kart 2", widget: string, hint: "Kalın kısım|ince kısım" }
-          - { name: brands, label: "Markalar şeridi", widget: list, field: { name: brand, label: Marka, widget: string }, collapsed: false, label_singular: "marka" }
+          - name: brands
+            label: "Markalar şeridi"
+            label_singular: "marka"
+            widget: list
+            collapsed: false
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: "Marka adı", widget: string }
+              - { name: page, label: "Tıklayınca açılacak sayfa (isteğe bağlı)", widget: relation, collection: sayfalar, value_field: url, search_fields: [menuTitle, url], display_fields: [menuTitle], required: false, hint: "Boş bırakılırsa marka adı bağlantısız görünür" }
           - name: station
             label: "İstasyonlu robot süpürge bölümü"
             widget: object
             fields:
               - { name: eyebrow, label: "Küçük başlık", widget: string }
-              - { name: page, label: "Detay sayfası adresi (Hizmet Sayfaları'ndaki URL)", widget: string, required: false }
+              - { name: page, label: "Detay sayfası", widget: relation, collection: sayfalar, value_field: url, search_fields: [menuTitle, url], display_fields: [menuTitle], required: false }
               - { name: title, label: "Başlık", widget: string }
               - { name: text, label: "Metin", widget: text }
               - { name: faults, label: "Onarılan arızalar", widget: list, field: { name: fault, label: Arıza, widget: string }, collapsed: false, label_singular: "madde" }
@@ -132,7 +140,7 @@ collections:
                   - { label: "Kapı", value: gate }
                   - { label: "Scooter", value: scooter }
               - { name: featured, label: "Büyük kart olarak göster", widget: boolean, default: false, required: false }
-              - { name: page, label: "Detay sayfası adresi (isteğe bağlı)", widget: string, required: false, hint: "Hizmet Sayfaları'ndaki URL, örn: dyson-tamiri" }
+              - { name: page, label: "Detay sayfası (isteğe bağlı)", widget: relation, collection: sayfalar, value_field: url, search_fields: [menuTitle, url], display_fields: [menuTitle], required: false }
               - { name: title, label: "Başlık", widget: string }
               - { name: text, label: "Açıklama", widget: text }
               - { name: items, label: "Madde listesi (isteğe bağlı)", widget: list, required: false, field: { name: item, label: Madde, widget: string }, collapsed: false, label_singular: "madde" }
@@ -217,7 +225,7 @@ collections:
       - { name: url, label: "Sayfa adresi (URL)", widget: string, pattern: ["^[a-z0-9-]+$", "Sadece küçük harf, rakam ve tire (-) kullanın. Türkçe karakter kullanmayın."], hint: "Örn: dyson-tamiri → robotsupurgetamiri.com/dyson-tamiri/ — Yayınlandıktan sonra değiştirmemeniz önerilir." }
       - { name: published, label: "Yayında", widget: boolean, default: true }
       - { name: order, label: "Menüdeki sırası", widget: number, value_type: int, default: 10 }
-      - { name: brand, label: "Marka(lar) (varsa)", widget: string, required: false, hint: "Ana sayfadaki marka şeridinde bu markaların adı bu sayfaya link olur. Birden fazlaysa virgülle ayırın. Örn: Philips, De'Longhi, Siemens" }
+      - { name: brand, label: "Marka(lar) (varsa)", widget: string, required: false, hint: "Google için marka bilgisi. Birden fazlaysa virgülle ayırın. Örn: Philips, De'Longhi, Siemens. (Ana sayfadaki marka linkleri: 3. Ana Sayfa Metinleri → Markalar şeridi)" }
       - { name: seoTitle, label: "Google başlığı", widget: string, hint: "En fazla ~65 karakter" }
       - { name: seoDescription, label: "Google açıklaması", widget: text, hint: "En fazla ~160 karakter" }
       - { name: keywords, label: "Anahtar kelimeler (virgülle)", widget: text, required: false }

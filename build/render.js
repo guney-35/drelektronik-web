@@ -199,8 +199,13 @@
       '<div class="float-card float-card--b" aria-hidden="true">' + two(hero.floatB) + "</div>" +
       "</div></div>" +
       '<div class="wrap brands" aria-label="Tamir ettiğimiz markalar">' + brands.map(function (x) {
-        var bp = X.pages.filter(function (p) { return brandsOf(p).indexOf(String(x).toLowerCase()) !== -1; })[0];
-        return bp ? '<a href="/' + esc(slugOf(bp)) + '/">' + esc(x) + "</a>" : "<span>" + esc(x) + "</span>";
+        /* Panelde marka + bağlantı sayfası seçilir; eski düz yazı biçimi de desteklenir */
+        var name = typeof x === "object" ? (x.name || "") : String(x);
+        var bp = typeof x === "object"
+          ? X.pageBySlug(x.page)
+          : X.pages.filter(function (p) { return brandsOf(p).indexOf(name.toLowerCase()) !== -1; })[0];
+        if (!name) return "";
+        return bp ? '<a href="/' + esc(slugOf(bp)) + '/">' + esc(name) + "</a>" : "<span>" + esc(name) + "</span>";
       }).join("") + "</div>" +
       "</section>");
 
