@@ -99,10 +99,10 @@ collections:
               - { name: title, label: "Ana başlık", widget: string, hint: "Renkli görünmesini istediğiniz kelimeleri *yıldız* içine alın" }
               - { name: text, label: "Açıklama", widget: text }
               - { name: ctaText, label: "WhatsApp buton yazısı", widget: string }
-              - { name: trust, label: "Güven maddeleri", widget: list, field: { name: item, label: Madde, widget: string } }
+              - { name: trust, label: "Güven maddeleri", widget: list, field: { name: item, label: Madde, widget: string }, collapsed: false, label_singular: "madde" }
               - { name: floatA, label: "Kayan kart 1", widget: string, hint: "Kalın kısım|ince kısım" }
               - { name: floatB, label: "Kayan kart 2", widget: string, hint: "Kalın kısım|ince kısım" }
-          - { name: brands, label: "Markalar şeridi", widget: list, field: { name: brand, label: Marka, widget: string } }
+          - { name: brands, label: "Markalar şeridi", widget: list, field: { name: brand, label: Marka, widget: string }, collapsed: false, label_singular: "marka" }
           - name: station
             label: "İstasyonlu robot süpürge bölümü"
             widget: object
@@ -111,7 +111,7 @@ collections:
               - { name: page, label: "Detay sayfası adresi (Hizmet Sayfaları'ndaki URL)", widget: string, required: false }
               - { name: title, label: "Başlık", widget: string }
               - { name: text, label: "Metin", widget: text }
-              - { name: faults, label: "Onarılan arızalar", widget: list, field: { name: fault, label: Arıza, widget: string } }
+              - { name: faults, label: "Onarılan arızalar", widget: list, field: { name: fault, label: Arıza, widget: string }, collapsed: false, label_singular: "madde" }
               - { name: models, label: "Sık tamir edilen modeller", widget: text, required: false }
           - name: services
             label: "Hizmetler"
@@ -135,7 +135,7 @@ collections:
               - { name: page, label: "Detay sayfası adresi (isteğe bağlı)", widget: string, required: false, hint: "Hizmet Sayfaları'ndaki URL, örn: dyson-tamiri" }
               - { name: title, label: "Başlık", widget: string }
               - { name: text, label: "Açıklama", widget: text }
-              - { name: items, label: "Madde listesi (isteğe bağlı)", widget: list, required: false, field: { name: item, label: Madde, widget: string } }
+              - { name: items, label: "Madde listesi (isteğe bağlı)", widget: list, required: false, field: { name: item, label: Madde, widget: string }, collapsed: false, label_singular: "madde" }
           - name: reviews
             label: "Yorumlar bölümü"
             widget: object
@@ -234,7 +234,7 @@ collections:
           - { name: title, label: "Bölüm başlığı", widget: string }
           - { name: text, label: "Metin", widget: text, hint: "Yeni paragraf için bir satır boşluk bırakın" }
       - { name: faultsTitle, label: "Liste başlığı", widget: string, required: false }
-      - { name: faults, label: "Liste maddeleri (arızalar / hizmetler)", widget: list, required: false, field: { name: item, label: Madde, widget: string } }
+      - { name: faults, label: "Liste maddeleri (arızalar / hizmetler)", widget: list, required: false, field: { name: item, label: Madde, widget: string }, collapsed: false, label_singular: "madde" }
       - { name: modelsTitle, label: "Modeller başlığı", widget: string, required: false, hint: "Boş bırakılırsa: Sık tamir ettiğimiz modeller" }
       - { name: models, label: "Modeller", widget: text, required: false, hint: "Yeni paragraf için bir satır boşluk bırakın" }
       - name: faq
