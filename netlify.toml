@@ -51,25 +51,25 @@
 
 [[redirects]]
   from = "https://dysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
 
 [[redirects]]
   from = "http://dysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://www.dysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
 
 [[redirects]]
   from = "http://www.dysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
 
@@ -111,24 +111,24 @@
 
 [[redirects]]
   from = "https://izmirdysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
 
 [[redirects]]
   from = "http://izmirdysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://www.izmirdysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
 
 [[redirects]]
   from = "http://www.izmirdysontamiri.com/*"
-  to = "https://robotsupurgetamiri.com/:splat"
+  to = "https://robotsupurgetamiri.com/dyson-tamiri/"
   status = 301
   force = true
