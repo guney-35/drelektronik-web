@@ -1,0 +1,52 @@
+{
+  "url": "karcher-tamiri",
+  "order": 7,
+  "published": true,
+  "brand": "Kärcher",
+  "menuTitle": "Karcher Tamiri",
+  "seoTitle": "Karcher Tamiri İzmir | FC, WD, WV, K Serisi | Dr. Elektronik",
+  "seoDescription": "Kärcher tamiri: FC zemin temizleyici, WD ıslak-kuru süpürge, WV cam vakumu, K serisi basınçlı yıkama ve SC buharlı temizleyici. Batarya ve kart onarımı.",
+  "keywords": "karcher tamiri, karcher tamiri izmir, kärcher tamiri, karcher servisi izmir, karcher fc 7 tamiri, karcher fc 5 tamiri, karcher wd tamiri, karcher wv tamiri, karcher cam vakumu tamiri, karcher basınçlı yıkama tamiri, karcher k5 tamiri, karcher batarya tamiri, karcher buharlı temizleyici tamiri",
+  "eyebrow": "Kärcher temizlik makinesi tamiri",
+  "h1": "*Karcher* Tamiri",
+  "intro": "Kärcher FC zemin temizleyici, WD ıslak-kuru süpürge, WV cam vakumu, K serisi basınçlı yıkama ve SC buharlı temizleyici makinelerinde motor, pompa, batarya ve elektronik kart arızalarını onarıyoruz. Cihazınızı İzmir'deki atölyemize getirebilir ya da Türkiye'nin her ilinden ücretsiz kargo ile gönderebilirsiniz.",
+  "ctaText": "Kärcher'im için bilgi al",
+  "sections": [
+    {
+      "title": "Tamir ettiğimiz Kärcher ürünleri",
+      "text": "Kärcher ev tipi temizlik makinelerinin çoğunda motor, pompa, şalter ve elektronik kontrol kartı bulunur. Şarjlı modellerde bunlara lityum iyon batarya ve şarj devresi eklenir. Arızanın nedenini ölçüm yaparak buluyor, sadece gereken parçayı onarıyor ya da değiştiriyoruz.\n\nÖzellikle FC serisi şarjlı zemin temizleyicilerde ve WV cam vakumlarında batarya ve kart arızaları sık görülür. Bu cihazlarda bataryayı kaliteli hücrelerle yeniliyor, kartı komponent seviyesinde onarıyoruz."
+    },
+    {
+      "title": "Basınçlı yıkama makinesi arızaları",
+      "text": "K serisi basınçlı yıkama makinelerinde motorun çalışıp durması, basınç yapmaması, tetik bırakıldığında kapanmaması ya da hiç çalışmaması gibi sorunlar genellikle basınç şalteri, motor sargısı, kondansatör veya pompa contalarından kaynaklanır. Kireçlenme ve donma da pompa arızalarının sık nedenlerindendir. Tespit sonrası size net fiyat bildirip onayınızla onarıyoruz."
+    }
+  ],
+  "faultsTitle": "Kärcher makinelerinde onardığımız arızalar",
+  "faults": [
+    "Hiç çalışmıyor, açılmıyor",
+    "Şarj olmuyor, batarya çabuk bitiyor",
+    "Silindir / fırça motoru dönmüyor (FC serisi)",
+    "Emiş yok, motor arızası (WD / WV serisi)",
+    "Su vermiyor, pompa arızası",
+    "Basınç yapmıyor, çalışıp duruyor (K serisi)",
+    "Isıtmıyor, buhar vermiyor (SC serisi)",
+    "Elektronik kart ve şalter arızaları"
+  ],
+  "modelsTitle": "Sık tamir ettiğimiz modeller",
+  "models": "FC zemin temizleyiciler: FC 3, FC 5, FC 7, FC 8\n\nWD ıslak-kuru süpürgeler: WD 2, WD 3, WD 4, WD 5, WD 6\n\nWV cam vakumları: WV 2, WV 5, WV 6\n\nK serisi basınçlı yıkama: K 2, K 3, K 4, K 5, K 7\n\nSC buharlı temizleyiciler ve VC şarjlı dikey süpürgeler",
+  "faq": [
+    {
+      "q": "Kärcher FC 7 şarj olmuyor, tamir edilir mi?",
+      "a": "Evet. Sorun genellikle batarya, şarj devresi veya şarj istasyonundan kaynaklanır. Ölçüm yaparak nedeni bulup bataryayı yeniliyor ya da kartı onarıyoruz."
+    },
+    {
+      "q": "Kärcher basınçlı yıkama makinem çalışıp duruyor, neden olur?",
+      "a": "Basınç şalteri, çek valf veya pompa contalarındaki kaçaklar makinenin sürekli çalışıp durmasına neden olabilir. Cihazı inceleyip arızalı parçayı onarıyoruz."
+    },
+    {
+      "q": "Şehir dışından Kärcher gönderebilir miyim?",
+      "a": "Evet. Türkiye'nin her ilinden anlaşmalı kargo ile ücretsiz gönderim yapabilirsiniz. Göndermeden önce cihazdaki suyu boşaltmanızı ve WhatsApp'tan bize yazmanızı öneriyoruz."
+    }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Kärcher'in yetkili servisi değildir. Marka ve model adları yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

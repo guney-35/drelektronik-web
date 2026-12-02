@@ -54,6 +54,7 @@
     { "name": "Ecovacs", "page": "istasyonlu-robot-supurge-servisi" },
     { "name": "iRobot Roomba", "page": "istasyonlu-robot-supurge-servisi" },
     { "name": "Dyson", "page": "dyson-tamiri" },
+    { "name": "Kärcher", "page": "karcher-tamiri" },
     { "name": "Philips", "page": "kahve-makinesi-tamiri" },
     { "name": "De'Longhi", "page": "kahve-makinesi-tamiri" },
     { "name": "Siemens", "page": "kahve-makinesi-tamiri" },
