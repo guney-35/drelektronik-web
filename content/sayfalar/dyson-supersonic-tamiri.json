@@ -1,0 +1,47 @@
+{
+  "url": "dyson-supersonic-tamiri",
+  "parent": "dyson-tamiri",
+  "order": 23,
+  "published": true,
+  "brand": "Dyson",
+  "menuTitle": "Dyson Supersonic Tamiri",
+  "seoTitle": "Dyson Supersonic Tamiri İzmir | Dr. Elektronik",
+  "seoDescription": "Dyson Supersonic saç kurutma makinesi tamiri: ısıtmama, kapanma, yanıp sönen ışık, motor ve kablo arızaları. Kart seviyesinde onarım, ücretsiz kargo.",
+  "keywords": "dyson supersonic tamiri, dyson supersonic tamiri izmir, dyson fön makinesi tamiri, dyson supersonic ısıtmıyor, dyson supersonic kapanıyor, dyson supersonic ışık yanıp sönüyor, dyson saç kurutma makinesi tamiri",
+  "eyebrow": "Dyson saç kurutma makinesi",
+  "h1": "*Dyson Supersonic* Tamiri",
+  "intro": "Dyson Supersonic saç kurutma makinelerinde ısıtmama, çalışıp kapanma, yanıp sönen uyarı ışıkları, motor ve kablo arızalarını onarıyoruz. Garantisi bitmiş Supersonic'inizi İzmir'deki atölyemize getirebilir ya da Türkiye'nin her ilinden ücretsiz kargo ile gönderebilirsiniz.",
+  "ctaText": "Supersonic'im için bilgi al",
+  "sections": [
+    {
+      "title": "Supersonic'te sık görülen arızalar",
+      "text": "Supersonic, sapın içinde yer alan küçük ve çok hızlı bir motor, ısıtıcı eleman, sıcaklık sensörü ve kontrol kartından oluşur. En sık karşılaştığımız sorunlar cihazın ısıtmaması, birkaç saniye çalışıp durması, ışıkların yanıp sönmesi ve kablonun sap girişinde kırılmasıdır.\n\nUyarı ışıkları çoğu zaman tıkalı filtreyi gösterir, ama filtre temizliğine rağmen sorun sürüyorsa motor, ısıtıcı veya kart arızası söz konusudur."
+    },
+    {
+      "title": "Ölçerek tespit, kart seviyesinde onarım",
+      "text": "Cihazı açıp motoru, ısıtıcıyı, sensörü ve kartı ölçüm yaparak kontrol ediyoruz. Arızalı komponenti onarıyor ya da değiştiriyor, kablo hasarlarını güvenli şekilde gideriyoruz. Onarımdan sonra cihaz tüm ısı ve hız kademelerinde test edilir."
+    }
+  ],
+  "faultsTitle": "Supersonic'te onardığımız arızalar",
+  "faults": [
+    "Isıtmıyor, sadece soğuk hava veriyor",
+    "Çalışıp kapanıyor ya da kesik kesik çalışıyor",
+    "Uyarı ışıkları yanıp sönüyor",
+    "Hiç açılmıyor",
+    "Kablo hasarı, kablo oynatınca kesilme",
+    "Motor sesi veya güç kaybı"
+  ],
+  "modelsTitle": "Tamir ettiğimiz modeller",
+  "models": "Dyson Supersonic, Supersonic Origin, Supersonic Nural, Supersonic r ve diğer Supersonic saç kurutma makinesi modelleri.",
+  "faq": [
+    {
+      "q": "Dyson Supersonic'im ısıtmıyor, tamir edilir mi?",
+      "a": "Evet. Isıtmama sorunu ısıtıcı eleman, sıcaklık sensörü veya kontrol kartından kaynaklanabilir. Ölçüm yaparak arızayı bulup onarıyoruz."
+    },
+    {
+      "q": "Supersonic'in ışığı yanıp sönüyor, ne demek?",
+      "a": "Çoğu zaman filtrenin tıkandığını gösterir. Filtreyi temizledikten sonra da devam ediyorsa motor, ısıtıcı veya kart arızası olabilir."
+    }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dyson'ın yetkili servisi değildir. Dyson ve Supersonic adları yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

@@ -288,3 +288,11 @@ h3{font-size:1.2rem;margin-bottom:.4rem}
 }
 .page-hero--404{padding:clamp(4rem,10vw,7rem) 0;text-align:left}
 .page-hero--404 .pill-links{margin-top:2.5rem}
+/* alt sayfa kartları (örn. Dyson hizmetlerimiz) */
+.sub-pages{margin-bottom:2.5rem}
+.sub-pages__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+.sub-page{display:flex;flex-direction:column;gap:.5rem;padding:1.2rem 1.3rem;border-radius:14px;background:var(--bg-2);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.sub-page:hover{border-color:rgba(34,211,238,.5);transform:translateY(-3px)}
+.sub-page strong{font-family:var(--display);font-size:1.05rem}
+.sub-page span{color:var(--muted);font-size:.9rem;line-height:1.5}
+.sub-page em{font-style:normal;color:var(--accent);font-weight:600;font-size:.9rem;margin-top:auto}

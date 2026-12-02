@@ -1,0 +1,51 @@
+{
+  "url": "dyson-batarya-degisimi",
+  "parent": "dyson-tamiri",
+  "order": 24,
+  "published": true,
+  "brand": "Dyson",
+  "menuTitle": "Dyson Batarya Değişimi",
+  "seoTitle": "Dyson Batarya Değişimi İzmir | V8, V10, V11, V15",
+  "seoDescription": "Dyson batarya değişimi ve yenileme: V6, V7, V8, V10, V11, V15. Kaliteli hücre, punta kaynak, koruma kartı kontrolü ve kapasite testi. Ücretsiz kargo.",
+  "keywords": "dyson batarya değişimi, dyson batarya yenileme, dyson pil değişimi, dyson v8 batarya, dyson v10 batarya, dyson v11 batarya, dyson v15 batarya, dyson batarya tamiri izmir, dyson şarj olmuyor, dyson çabuk bitiyor",
+  "eyebrow": "Dyson şarjlı süpürge bataryası",
+  "h1": "*Dyson Batarya* Değişimi",
+  "intro": "Şarjı çabuk biten, tam şarjda bile hemen kapanan ya da hiç şarj olmayan Dyson süpürgelerin bataryasını kaliteli lityum iyon hücrelerle yeniliyoruz. Batarya hücrelerini punta kaynağı ile birleştiriyor, koruma kartını kontrol ediyor ve kapasite testi yapıyoruz.",
+  "ctaText": "Dyson bataryam için bilgi al",
+  "sections": [
+    {
+      "title": "Dyson bataryası ne zaman yenilenmeli?",
+      "text": "Dyson süpürgelerdeki lityum iyon bataryalar zamanla kapasite kaybeder. Çalışma süresinin belirgin şekilde kısalması, tam şarjlıyken birkaç dakika sonra kapanma, kesik kesik çalışma veya şarj ışığının hiç yanmaması bataryanın yenilenmesi gerektiğine işaret eder.\n\nUzun süre kullanılmadan bekleyen ya da tamamen boşalmış bataryalarda koruma kartı kendini kilitleyebilir. Bu durumda bataryayı ölçüp hücrelerin mi yoksa kartın mı sorunlu olduğunu tespit ediyoruz."
+    },
+    {
+      "title": "Doğru yöntemle yenileme",
+      "text": "Batarya paketini açıp her hücreyi ayrı ayrı ölçüyoruz. Yenilemede kaliteli ve birbiriyle eşleştirilmiş hücreler kullanıyor, hücreleri lehim ile değil punta kaynağı ile birleştiriyoruz; lehimin ısısı hücrelere zarar verir. Koruma kartını kontrol ediyor ya da onarıyor, paketi teslimden önce şarj-deşarj ve kapasite testinden geçiriyoruz."
+    }
+  ],
+  "faultsTitle": "Batarya ile ilgili onardığımız sorunlar",
+  "faults": [
+    "Çalışma süresi çok kısaldı",
+    "Tam şarjlıyken birkaç dakikada kapanıyor",
+    "Hiç şarj olmuyor, şarj ışığı yanmıyor",
+    "Kesik kesik çalışma",
+    "Kilitlenmiş batarya koruma kartı",
+    "Şarj soketi ve şarj adaptörü arızaları"
+  ],
+  "modelsTitle": "Batarya yenilediğimiz modeller",
+  "models": "Dyson V6, V7, V8, V10, V11, V12 Detect Slim, V15 Detect, Gen5detect ve diğer şarjlı dikey süpürge modelleri.",
+  "faq": [
+    {
+      "q": "Dyson bataryası değiştirilebilir mi?",
+      "a": "Evet. Batarya paketini kaliteli hücrelerle yeniliyor, koruma kartını kontrol ediyor ve kapasite testinden geçiriyoruz."
+    },
+    {
+      "q": "Batarya yenileme yeni batarya almaktan uygun mu?",
+      "a": "Çoğu durumda evet. Özellikle orijinal yedek bataryası pahalı ya da bulunması zor modellerde hücre yenileme ekonomik bir çözümdür. Tespitten sonra size net fiyat bildiriyoruz."
+    },
+    {
+      "q": "Bataryayı kargo ile gönderebilir miyim?",
+      "a": "Evet. Türkiye'nin her ilinden anlaşmalı kargo ile ücretsiz gönderim yapabilirsiniz. Bataryayı tek başına ya da cihazla birlikte gönderebilirsiniz; WhatsApp'tan bize yazmanız yeterli."
+    }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dyson'ın yetkili servisi değildir. Dyson adı yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

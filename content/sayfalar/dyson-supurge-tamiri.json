@@ -1,0 +1,53 @@
+{
+  "url": "dyson-supurge-tamiri",
+  "parent": "dyson-tamiri",
+  "order": 21,
+  "published": true,
+  "brand": "Dyson",
+  "menuTitle": "Dyson Süpürge Tamiri",
+  "seoTitle": "Dyson Süpürge Tamiri İzmir | V8, V10, V11, V15",
+  "seoDescription": "Dyson şarjlı süpürge tamiri: V8, V10, V11, V12, V15 ve Gen5. Kesik kesik çalışma, açılmama, motor, kart ve fırça başlığı arızaları. Ücretsiz kargo.",
+  "keywords": "dyson süpürge tamiri, dyson süpürge tamiri izmir, dyson v11 tamiri, dyson v15 tamiri, dyson v8 tamiri, dyson v10 tamiri, dyson v12 tamiri, dyson kesik kesik çalışıyor, dyson süpürge açılmıyor, dyson motor arızası, dyson fırça başlığı dönmüyor",
+  "eyebrow": "Dyson şarjlı dikey süpürgeler",
+  "h1": "*Dyson Süpürge* Tamiri",
+  "intro": "Dyson V8, V10, V11, V12 Detect Slim, V15 Detect ve Gen5 şarjlı dikey süpürgelerde kesik kesik çalışma, hiç açılmama, kısa çalışma süresi, motor ve elektronik kart arızalarını onarıyoruz. Tamir edilen tüm Dyson dikey süpürgelerin iç temizliğini ücretsiz yapıyoruz.",
+  "ctaText": "Dyson süpürgem için bilgi al",
+  "sections": [
+    {
+      "title": "Dyson süpürge neden kesik kesik çalışır?",
+      "text": "Dyson süpürgelerde en sık karşılaşılan şikâyet, cihazın tetiğe basınca çalışıp hemen durması ya da kesik kesik (pulsing) çalışmasıdır. Bu belirti çoğu zaman zayıflamış batarya hücrelerinden, batarya koruma kartından, tıkalı filtreden veya hava kanalındaki bir tıkanıklıktan kaynaklanır. Bazı durumlarda motor kontrol kartı ya da tetik mekanizması arızalıdır.\n\nCihazı açıp ölçüm yaparak hangisinin sorun olduğunu buluyoruz. Böylece gerekmeyen bir parçayı değiştirmeden, sadece arızalı kısmı onarıyoruz."
+    },
+    {
+      "title": "Motor, kart ve fırça başlığı onarımı",
+      "text": "Dyson'ın dijital motoru ve onu süren kontrol kartı cihazın en pahalı parçalarıdır. Kart üzerinde ölçüm yaparak arızalı komponenti tespit ediyor, çoğu durumda kartı değiştirmeden onarıyoruz. Dönmeyen ya da takılınca cihazı durduran fırça başlıklarında motor, rulman ve bağlantı kontaklarını onarıyoruz. V11 ve V15 modellerdeki LCD ekran hatalarını da inceliyoruz."
+    }
+  ],
+  "faultsTitle": "Dyson süpürgelerde onardığımız arızalar",
+  "faults": [
+    "Kesik kesik çalışma (pulsing), tetiğe basınca durma",
+    "Hiç açılmama, şarj ışığı yanmama",
+    "Mavi veya kırmızı ışık yanıp sönme",
+    "Çok kısa çalışma süresi",
+    "Motor ve motor kontrol kartı arızası",
+    "Fırça başlığı dönmüyor, takılınca duruyor",
+    "LCD ekranda hata (V11, V15)",
+    "Emişte zayıflama, filtre ve hava kanalı tıkanıklığı"
+  ],
+  "modelsTitle": "Tamir ettiğimiz Dyson süpürge modelleri",
+  "models": "Dyson V6, V7, V8, V10, V11, V12 Detect Slim, V15 Detect, Gen5detect, Digital Slim, Outsize ve diğer şarjlı dikey süpürge modelleri.",
+  "faq": [
+    {
+      "q": "Dyson süpürgem kesik kesik çalışıyor, tamir edilir mi?",
+      "a": "Evet. Bu belirti genellikle batarya, batarya koruma kartı, filtre veya hava kanalı tıkanıklığından kaynaklanır. Ölçüm yaparak gerçek nedeni bulup onarıyoruz."
+    },
+    {
+      "q": "Dyson süpürgem hiç açılmıyor, ne yapmalıyım?",
+      "a": "Önce cihazı tam şarj edip filtreyi kontrol edin. Hâlâ açılmıyorsa batarya, koruma kartı veya motor kartı arızalı olabilir; cihazı bize getirebilir ya da ücretsiz kargo ile gönderebilirsiniz."
+    },
+    {
+      "q": "Tamirden sonra süpürgemi temizliyor musunuz?",
+      "a": "Evet. Tamir ettiğimiz tüm Dyson dikey süpürgelerin iç temizliğini ücretsiz yapıyoruz."
+    }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dyson'ın yetkili servisi değildir. Dyson adı yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}

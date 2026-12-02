@@ -224,6 +224,7 @@ collections:
       - { name: menuTitle, label: "Sayfa adı (menüde görünen)", widget: string }
       - { name: url, label: "Sayfa adresi (URL)", widget: string, pattern: ["^[a-z0-9-]+$", "Sadece küçük harf, rakam ve tire (-) kullanın. Türkçe karakter kullanmayın."], hint: "Örn: dyson-tamiri → robotsupurgetamiri.com/dyson-tamiri/ — Yayınlandıktan sonra değiştirmemeniz önerilir." }
       - { name: published, label: "Yayında", widget: boolean, default: true }
+      - { name: parent, label: "Üst sayfa (alt sayfaysa)", widget: relation, collection: sayfalar, value_field: url, search_fields: [menuTitle, url], display_fields: [menuTitle], required: false, hint: "Örn. Dyson Airwrap Tamiri için Dyson Tamiri seçilir. Alt sayfalar üst menüde görünmez; üst sayfanın içinde kart olarak listelenir. Ana hizmet sayfası için boş bırakın." }
       - { name: order, label: "Menüdeki sırası", widget: number, value_type: int, default: 10 }
       - { name: brand, label: "Marka(lar) (varsa)", widget: string, required: false, hint: "Google için marka bilgisi. Birden fazlaysa virgülle ayırın. Örn: Philips, De'Longhi, Siemens. (Ana sayfadaki marka linkleri: 3. Ana Sayfa Metinleri → Markalar şeridi)" }
       - { name: seoTitle, label: "Google başlığı", widget: string, hint: "En fazla ~65 karakter" }

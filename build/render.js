@@ -46,6 +46,9 @@
     X.waBtn = function (cls, label) { return '<a class="btn ' + cls + '" href="' + esc(X.wa) + '" target="_blank" rel="noopener">' + icon("wa") + " " + label + "</a>"; };
     X.pageUrl = function (p) { return site + "/" + slugOf(p) + "/"; };
     X.pageBySlug = function (sl) { sl = String(sl || "").replace(/^\/+|\/+$/g, ""); return X.pages.filter(function (p) { return slugOf(p) === sl; })[0]; };
+    /* Alt sayfalar (parent alanı dolu olanlar) menüde görünmez, üst sayfalarının içinde listelenir */
+    X.topPages = X.pages.filter(function (p) { return !p.parent || !X.pageBySlug(p.parent); });
+    X.childrenOf = function (p) { return X.pages.filter(function (c) { return c.parent && X.pageBySlug(c.parent) === p; }); };
     X.provider = {
       "@type": "LocalBusiness", "@id": X.url + "#business", name: b.name, telephone: X.tel, url: X.url,
       address: { "@type": "PostalAddress", streetAddress: b.street, addressLocality: b.district, addressRegion: b.city, addressCountry: "TR" }
@@ -86,9 +89,9 @@
   }
 
   function headerHtml(X) {
-    var links = X.pages.length
+    var links = X.topPages.length
       ? '<div class="nav__drop"><a href="/#hizmetler">Hizmetler</a><div class="nav__menu">' +
-        X.pages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("") + "</div></div>"
+        X.topPages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("") + "</div></div>"
       : '<a href="/#hizmetler">Hizmetler</a>';
     return '<header class="nav" id="top"><div class="wrap nav__inner">' +
       '<a class="brand" href="/" aria-label="' + esc(X.b.shortName) + ' ana sayfa">' + BRAND_SVG + "</a>" +
@@ -105,8 +108,8 @@
 
   function footerHtml(X) {
     var b = X.b;
-    var svc = X.pages.length
-      ? X.pages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("")
+    var svc = X.topPages.length
+      ? X.topPages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("")
       : arr(X.h.services).map(function (x) { return '<a href="/#hizmetler">' + esc(x.title) + "</a>"; }).join("");
     return '<footer class="footer"><div class="wrap footer__inner"><div><a class="brand" href="/">' + BRAND_SVG + "</a><p>" + esc(X.s.businessDescription) + "</p></div>" +
       '<nav aria-label="Alt menü"><strong>Hizmetler</strong>' + svc + "</nav>" +
@@ -228,7 +231,7 @@
           (items.length ? "<ul>" + items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" : "") +
           (sp ? '<a class="card__more" href="/' + esc(slugOf(sp)) + '/">Detaylı bilgi →</a>' : "") + "</article>";
       }).join("") + "</div>" +
-      (X.pages.length ? '<div class="pill-links">' + X.pages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("") + "</div>" : "") +
+      (X.topPages.length ? '<div class="pill-links">' + X.topPages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("") + "</div>" : "") +
       "</div></section>");
 
     /* yorumlar */
@@ -286,7 +289,12 @@
     var X = common(c), b = X.b;
     var url = X.pageUrl(p), name = p.menuTitle || plain(p.h1);
     var faults = arr(p.faults), sections = arr(p.sections), faq = arr(p.faq);
-    var others = X.pages.filter(function (o) { return slugOf(o) !== slugOf(p); });
+    var parent = p.parent ? X.pageBySlug(p.parent) : null;
+    var children = X.childrenOf(p);
+    var siblings = parent ? X.childrenOf(parent).filter(function (o) { return o !== p; }) : [];
+    var others = X.topPages.filter(function (o) { return o !== p && o !== parent; });
+    var pName = function (o) { return o.menuTitle || plain(o.h1); };
+    var linkList = function (list) { return list.map(function (o) { return '<a href="/' + esc(slugOf(o)) + '/">' + esc(pName(o)) + " →</a>"; }).join(""); };
 
     var svcLd = {
       "@context": "https://schema.org", "@type": "Service",
@@ -296,9 +304,11 @@
     };
     var bl = String(p.brand || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean);
     if (bl.length) svcLd.brand = bl.map(function (n) { return { "@type": "Brand", name: n }; });
-    var crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Ana Sayfa", item: X.url },
-      { "@type": "ListItem", position: 2, name: name, item: url }] };
+    var crumbs = [{ name: "Ana Sayfa", url: X.url, href: "/" }];
+    if (parent) crumbs.push({ name: pName(parent), url: X.pageUrl(parent), href: "/" + slugOf(parent) + "/" });
+    crumbs.push({ name: name, url: url });
+    var crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement:
+      crumbs.map(function (cr, i) { return { "@type": "ListItem", position: i + 1, name: cr.name, item: cr.url }; }) };
 
     var out = [];
     out.push(headHtml(X, { title: p.seoTitle || name, description: p.seoDescription || p.intro, keywords: p.keywords, canonical: url, ld: [svcLd, crumbLd, faqLd(faq)] }));
@@ -306,7 +316,9 @@
     out.push('<main id="main">');
 
     out.push('<section class="page-hero"><div class="hero__grid" aria-hidden="true"></div><div class="wrap">' +
-      '<nav class="crumbs" aria-label="Sayfa yolu"><a href="/">Ana Sayfa</a><span aria-hidden="true">›</span><span>' + esc(name) + "</span></nav>" +
+      '<nav class="crumbs" aria-label="Sayfa yolu">' + crumbs.map(function (cr) {
+        return cr.href ? '<a href="' + esc(cr.href) + '">' + esc(cr.name) + '</a><span aria-hidden="true">›</span>' : "<span>" + esc(cr.name) + "</span>";
+      }).join("") + "</nav>" +
       ratingPill(X) +
       (p.eyebrow ? '<p class="hero__kicker">' + esc(p.eyebrow) + "</p>" : "") +
       "<h1>" + hl(p.h1) + "</h1>" +
@@ -316,6 +328,9 @@
       "</div></section>");
 
     out.push('<section class="section"><div class="wrap page-grid"><article class="prose">' +
+      (children.length ? '<div class="sub-pages"><h2>' + esc(pName(p)) + ' hizmetlerimiz</h2><div class="sub-pages__grid">' +
+        children.map(function (ch) { return '<a class="sub-page" href="/' + esc(slugOf(ch)) + '/"><strong>' + esc(pName(ch)) + "</strong><span>" + esc(ch.seoDescription || ch.intro || "") + "</span><em>Detaylı bilgi →</em></a>"; }).join("") +
+        "</div></div>" : "") +
       sections.map(function (sec) { return (sec.title ? "<h2>" + hl(sec.title) + "</h2>" : "") + paras(sec.text); }).join("") +
       (faults.length ? "<h2>" + esc(p.faultsTitle || "Onardığımız arızalar") + '</h2><ul class="station__list">' +
         faults.map(function (f) { return "<li>" + icon("check") + esc(f) + "</li>"; }).join("") + "</ul>" : "") +
@@ -326,9 +341,10 @@
       '<ul class="aside-list"><li>' + icon("check") + "Arıza tespiti sonrası net fiyat</li><li>" + icon("check") + "Onayınız olmadan işlem yok</li><li>" + icon("truck") + "Türkiye geneli ücretsiz kargo</li><li>" + icon("pin") + esc(b.district + " / " + b.city) + " atölye</li></ul>" +
       X.waBtn("btn--primary btn--block", "WhatsApp'tan Yaz") +
       '<a class="btn btn--ghost btn--block" href="tel:' + esc(X.tel) + '">' + icon("phone") + " " + esc(b.phoneDisplay) + "</a></div>" +
+      (parent ? '<div class="aside-box"><h3>' + esc(pName(parent)) + '</h3><nav class="aside-links">' +
+        linkList([parent]) + linkList(siblings) + "</nav></div>" : "") +
       (others.length ? '<div class="aside-box"><h3>Diğer hizmetlerimiz</h3><nav class="aside-links">' +
-        others.map(function (o) { return '<a href="/' + esc(slugOf(o)) + '/">' + esc(o.menuTitle || plain(o.h1)) + " →</a>"; }).join("") +
-        '<a href="/#hizmetler">Tüm hizmetler →</a></nav></div>' : "") +
+        linkList(others) + '<a href="/#hizmetler">Tüm hizmetler →</a></nav></div>' : "") +
       "</aside></div></section>");
 
     /* kısa yorum şeridi */
@@ -389,7 +405,7 @@
       '<p class="hero__kicker">Hata 404</p><h1>Aradığınız sayfa <span class="hl">bulunamadı</span></h1>' +
       '<p class="lead">Sayfa taşınmış ya da adresi yanlış yazılmış olabilir. Aşağıdaki hizmetlerimizden birine göz atabilir veya bize doğrudan yazabilirsiniz.</p>' +
       '<div class="hero__cta"><a class="btn btn--primary" href="/">Ana Sayfaya Dön</a>' + X.waBtn("btn--ghost", "WhatsApp'tan Yaz") + "</div>" +
-      (X.pages.length ? '<div class="pill-links">' + X.pages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("") + "</div>" : "") +
+      (X.topPages.length ? '<div class="pill-links">' + X.topPages.map(function (p) { return '<a href="/' + esc(slugOf(p)) + '/">' + esc(p.menuTitle || plain(p.h1)) + "</a>"; }).join("") + "</div>" : "") +
       "</div></section></main>");
     out.push(footerHtml(X));
     out.push(tailHtml(X));

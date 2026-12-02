@@ -1,0 +1,52 @@
+{
+  "url": "dyson-airwrap-tamiri",
+  "parent": "dyson-tamiri",
+  "order": 22,
+  "published": true,
+  "brand": "Dyson",
+  "menuTitle": "Dyson Airwrap Tamiri",
+  "seoTitle": "Dyson Airwrap Tamiri İzmir | Dr. Elektronik",
+  "seoDescription": "Dyson Airwrap tamiri: ısıtmama, kendiliğinden kapanma, yanıp sönen ışık, motor ve kablo arızaları. Kart seviyesinde onarım, Türkiye geneli ücretsiz kargo.",
+  "keywords": "dyson airwrap tamiri, dyson airwrap tamiri izmir, dyson airwrap ısıtmıyor, dyson airwrap kapanıyor, dyson airwrap kablo tamiri, dyson airwrap ışık yanıp sönüyor, dyson airwrap servisi",
+  "eyebrow": "Dyson saç şekillendirici",
+  "h1": "*Dyson Airwrap* Tamiri",
+  "intro": "Dyson Airwrap saç şekillendiricilerde ısıtmama, kendiliğinden kapanma, yanıp sönen uyarı ışıkları, motor ve kablo arızalarını onarıyoruz. Cihazınızı İzmir'deki atölyemize getirebilir ya da Türkiye'nin her ilinden ücretsiz kargo ile gönderebilirsiniz.",
+  "ctaText": "Airwrap'ım için bilgi al",
+  "sections": [
+    {
+      "title": "Airwrap'ta sık görülen arızalar",
+      "text": "Airwrap; yüksek devirli bir motor, ısıtıcı eleman, sıcaklık sensörü ve bunları yöneten bir kontrol kartından oluşur. En sık karşılaştığımız sorunlar cihazın ısıtmaması, birkaç saniye çalışıp kapanması, ışıkların yanıp sönmesi ve kablonun cihaza girdiği yerde kırılmasıdır.\n\nKablo kırılması özellikle sık görülür: kablo sürekli bükülen bölgeden zamanla içten kopar ve cihaz kablo oynatıldıkça kesik kesik çalışır. Bu arızayı güvenli şekilde onarıyoruz."
+    },
+    {
+      "title": "Filtre, motor ve kart onarımı",
+      "text": "Tıkalı filtre cihazın aşırı ısınıp kendini kapatmasına neden olabilir. Temizlikle düzelmeyen durumlarda motoru, ısıtıcıyı ve sıcaklık sensörünü ölçerek arızayı buluyor, kontrol kartını komponent seviyesinde onarıyoruz. Onarımdan sonra cihaz tüm ısı ve hız kademelerinde test edilir."
+    }
+  ],
+  "faultsTitle": "Airwrap'ta onardığımız arızalar",
+  "faults": [
+    "Isıtmıyor, sadece soğuk hava veriyor",
+    "Çalışıp birkaç saniye sonra kapanıyor",
+    "Uyarı ışıkları yanıp sönüyor",
+    "Hiç açılmıyor",
+    "Kablo hasarı, kablo oynatınca kesilme",
+    "Motor sesi, titreşim ya da güç kaybı",
+    "Başlıklar takılınca çalışmama"
+  ],
+  "modelsTitle": "Tamir ettiğimiz modeller",
+  "models": "Dyson Airwrap, Airwrap Complete, Airwrap Complete Long, Airwrap Origin, Airwrap i.d. ve diğer Airwrap modelleri.",
+  "faq": [
+    {
+      "q": "Dyson Airwrap'ım ısıtmıyor, tamir edilir mi?",
+      "a": "Evet. Isıtmama sorunu ısıtıcı eleman, sıcaklık sensörü veya kontrol kartından kaynaklanabilir. Ölçüm yaparak arızayı bulup onarıyoruz."
+    },
+    {
+      "q": "Airwrap kablosu kırıldı, değiştirilebilir mi?",
+      "a": "Evet. Kablo kırılması Airwrap'ta sık görülen bir arızadır ve güvenli şekilde onarılabilir."
+    },
+    {
+      "q": "Airwrap'ım çalışıp kapanıyor, neden olur?",
+      "a": "Önce filtreyi temizleyin. Sorun devam ediyorsa aşırı ısınma koruması, motor veya kart arızası olabilir; cihazı inceleyip onarıyoruz."
+    }
+  ],
+  "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dyson'ın yetkili servisi değildir. Dyson ve Airwrap adları yalnızca onardığımız cihazları belirtmek için kullanılmıştır."
+}
