@@ -4,13 +4,13 @@
   "h1": "İzmir'de *Dyson Tamiri*",
   "eyebrow": "Dyson onarım uzmanı",
   "models": "Dyson V6, V7, V8, V10, V11, V12 Detect Slim, V15 Detect, Gen5 · Airwrap · Supersonic · Corrale · Airstrait · Dyson hava temizleyici ve fanlar.",
-  "keywords": "Dyson tamiri, Dyson tamiri İzmir, Dyson servisi, Dyson süpürge tamiri, Dyson V11 tamiri, Dyson V15 tamiri, Dyson batarya değişimi, Dyson Airwrap tamiri, Dyson Supersonic tamiri",
-  "intro": "Dyson şarjlı dikey süpürgeler, Airwrap, Supersonic saç kurutma makinesi, Corrale ve Airstrait düzleştiricilerde kart seviyesinde arıza tespiti ve onarım. Garantisi bitmiş ya da tamiri pahalı bulunan Dyson cihazlarınızı yeniden çalıştırıyoruz.",
+  "keywords": "Dyson tamiri, Dyson tamiri İzmir, Dyson servisi, Dyson elektrikli süpürge tamiri, Dyson elektrikli süpürge tamiri İzmir, Dyson elektrikli süpürge servisi, Dyson süpürge tamiri, Dyson V11 tamiri, Dyson V15 tamiri, Dyson batarya değişimi, Dyson Airwrap tamiri, Dyson Supersonic tamiri",
+  "intro": "Dyson elektrikli süpürgeler (şarjlı dikey süpürgeler), Airwrap, Supersonic saç kurutma makinesi, Corrale ve Airstrait düzleştiricilerde kart seviyesinde arıza tespiti ve onarım. Garantisi bitmiş ya da tamiri pahalı bulunan Dyson cihazlarınızı yeniden çalıştırıyoruz.",
   "published": true,
   "sections": [
     {
-      "title": "Dyson şarjlı süpürge tamiri",
-      "text": "Dyson V serisi süpürgelerde en sık görülen sorunlar kesik kesik çalışma (pulsing), hiç açılmama, kısa çalışma süresi ve mavi/kırmızı ışık hatalarıdır. Bu belirtilerin arkasında çoğu zaman zayıflamış batarya hücreleri, batarya koruma kartı, tetik mekanizması ya da motor kontrol kartı vardır.\n\nCihazı açıp ölçüm yaparak arızanın hangi parçadan kaynaklandığını buluyor, sadece gereken onarımı yapıyoruz. Tamir edilen tüm dikey süpürgelerin iç temizliğini de ücretsiz yapıyoruz."
+      "title": "Dyson elektrikli süpürge tamiri",
+      "text": "Dyson V serisi şarjlı elektrikli süpürgelerde en sık görülen sorunlar kesik kesik çalışma (pulsing), hiç açılmama, kısa çalışma süresi ve mavi/kırmızı ışık hatalarıdır. Bu belirtilerin arkasında çoğu zaman zayıflamış batarya hücreleri, batarya koruma kartı, tetik mekanizması ya da motor kontrol kartı vardır.\n\nDyson elektrikli süpürgenizi açıp ölçüm yaparak arızanın hangi parçadan kaynaklandığını buluyor, sadece gereken onarımı yapıyoruz. Tamir edilen tüm dikey süpürgelerin iç temizliğini de ücretsiz yapıyoruz."
     },
     {
       "title": "Airwrap, Supersonic, Corrale ve Airstrait onarımı",
@@ -39,6 +39,10 @@
       "a": "Evet. Bu belirti genellikle batarya, batarya koruma kartı veya bağlantı sorunundan kaynaklanır. Ölçüm yaparak nedeni buluyor ve onarıyoruz."
     },
     {
+      "q": "Dyson elektrikli süpürge tamiri için ne yapmalıyım?",
+      "a": "Dyson elektrikli süpürgenizi İzmir Gaziemir'deki atölyemize getirebilir ya da Türkiye'nin her ilinden ücretsiz kargo ile gönderebilirsiniz. Arızayı tespit ettikten sonra size net fiyat bildiriyoruz."
+    },
+    {
       "q": "Dyson bataryası değiştirilebilir mi?",
       "a": "Evet. Batarya paketini kaliteli hücrelerle yeniliyor, koruma kartını kontrol ediyor ve kapasite testinden geçiriyoruz."
     },
@@ -51,5 +55,5 @@
   "disclaimer": "Dr. Elektronik bağımsız bir özel servistir; Dyson'ın yetkili servisi değildir. Dyson adı yalnızca onardığımız cihazları belirtmek için kullanılmıştır.",
   "seoTitle": "Dyson Tamiri İzmir | Süpürge, Airwrap, Airstrait",
   "ctaText": "Dyson'ım için bilgi al",
-  "seoDescription": "İzmir'de Dyson tamiri: V8-V15 şarjlı süpürge, Airwrap, Supersonic, Corrale, Airstrait. Batarya yenileme, motor ve kart onarımı. Ücretsiz kargo."
+  "seoDescription": "İzmir'de Dyson tamiri: V8-V15 elektrikli süpürge, Airwrap, Supersonic, Corrale, Airstrait. Batarya yenileme, motor ve kart onarımı. Ücretsiz kargo."
 }
